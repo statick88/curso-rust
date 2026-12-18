@@ -1,0 +1,88 @@
+---
+title: "Laboratorio 3 · Dos compras, una función"
+---
+
+## Objetivo
+
+Emite dos totales en una sola ejecución. Usa la misma función para aplicar
+un descuento por compra sin repetir el cálculo en `main`.
+
+## Requisitos
+
+- [Tipos](../lecciones/02-tipos.qmd): reconocer precios en centavos y cantidades en unidades enteras.
+- [Funciones](../lecciones/03-funciones.qmd): pasar datos en orden y devolver el resultado de una expresión.
+
+## Datos
+
+| Compra | Precio (centavos por unidad) | Cantidad (unidades) | Descuento por compra (centavos) |
+|---|---:|---:|---:|
+| 1 | 1200 | 4 | 800 |
+| 2 | 250 | 3 | 50 |
+
+Usa estos valores fijos: son pequeños, no negativos y cada subtotal cabe en
+`u32`. En ambas compras, el descuento es menor o igual que el subtotal.
+
+## Instrucciones
+
+1. Anota el subtotal y el total que esperas en cada compra, antes de escribir código.
+2. En `main.rs`, define `calcular_total` con los parámetros `precio`, `cantidad` y `descuento`, en ese orden. Los tres parámetros y el retorno son de tipo `u32`.
+3. Dentro de la función, calcula el subtotal y aplica el descuento una sola vez. Devuelve el total con una expresión final sin punto y coma.
+4. Desde `main`, llama a la función una vez por cada fila. Muestra los resultados en dos líneas, en orden, con las etiquetas `Compra 1:` y `Compra 2:`. Después de cada etiqueta, escribe un espacio, el total, otro espacio y `centavos`.
+5. Compila con `rustc main.rs` y ejecuta `./main`. Contrasta las dos líneas con tus cuentas iniciales.
+
+## Entregables
+
+- **Fuente:** `main.rs` con una sola definición de `calcular_total` y dos llamadas.
+- **Salida:** las dos líneas copiadas de la misma ejecución.
+- **Razonamiento:** para cada fila, muestra el subtotal y explica cómo sabes que el descuento no lo supera.
+
+## Rúbrica manual (20 puntos)
+
+Suma los logros demostrados, incluso si la solución está incompleta. Asigna cero por cada logro ausente.
+
+| Criterio | Máximo | Asignación de puntos |
+|---|---:|---|
+| Definición | 4 | 1 por el nombre; 2 por los tres parámetros `u32` en orden; 1 por el tipo de retorno. |
+| Cálculo | 4 | 2 por calcular el subtotal en la función; 2 por devolver la resta del descuento como expresión final. |
+| Llamadas | 4 | 2 por cada compra que llama a la misma función con los datos correspondientes. |
+| Recibos | 4 | Por cada línea: 1 por el valor correcto y 1 por su etiqueta y unidad. |
+| Justificación | 4 | Por cada fila: 1 por el subtotal correcto y 1 por compararlo con el descuento. |
+
+## Solución
+
+<details>
+<summary>Comparar las llamadas, la salida y las cuentas</summary>
+
+```rust
+fn calcular_total(precio: u32, cantidad: u32, descuento: u32) -> u32 {
+    let subtotal = precio * cantidad;
+    subtotal - descuento
+}
+
+fn main() {
+    let primera = calcular_total(1200, 4, 800);
+    let segunda = calcular_total(250, 3, 50);
+
+    println!("Compra 1: {} centavos", primera);
+    println!("Compra 2: {} centavos", segunda);
+}
+```
+
+Salida esperada:
+
+```text
+Compra 1: 4000 centavos
+Compra 2: 700 centavos
+```
+
+En la primera compra, cuatro unidades a 1200 centavos dan 4800 centavos;
+800 no supera 4800 y quedan 4000. En la segunda, tres unidades a 250 dan
+750 centavos; 50 no supera 750 y quedan 700. En ambos casos se resta el
+descuento del subtotal, no del precio de cada unidad.
+
+</details>
+
+## Reflexión
+
+Señala qué líneas cambian los datos de una compra a otra. ¿Por qué esas
+líneas pueden ser distintas sin que cambie la definición de la función?

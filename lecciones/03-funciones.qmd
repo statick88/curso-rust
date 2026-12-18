@@ -1,0 +1,78 @@
+---
+title: "Clase 3 · Reutilizar el cálculo de una compra"
+---
+
+## Objetivo
+
+Separa el cálculo del total del mensaje del recibo: una función devuelve
+los centavos que se deben pagar y `main` muestra el resultado.
+
+## Conceptos
+
+La tienda calcula primero el subtotal y luego resta un descuento fijo una
+sola vez por compra. Para no copiar las operaciones en cada recibo,
+les damos un nombre: `calcular_total`.
+
+Lee `fn calcular_total(precio: u32, cantidad: u32, descuento: u32) -> u32`
+como una promesa: «Con estos tres datos, te devuelvo un entero».
+
+| Parte | Cómo leerla |
+|---|---|
+| `fn calcular_total` | Define la función y le da un nombre para llamarla. |
+| `precio`, `cantidad`, `descuento` | Son parámetros: nombres que reciben los valores de cada llamada, en ese orden. |
+| `-> u32` | Indica el tipo del valor que devuelve la función. Aquí representa centavos. |
+
+Trabajaremos solo con valores fijos no negativos cuyo producto cabe en
+`u32`. El descuento en centavos no puede superar el subtotal: así el
+resultado de la resta también es un entero no negativo.
+
+## Ejemplo guiado
+
+Retomemos los dos cuadernos de 125 centavos. Esta vez la tienda descuenta
+30 centavos del subtotal. Empieza a leer por `main`: localiza los tres
+valores de la llamada y busca el parámetro que recibe cada uno.
+
+```rust
+fn calcular_total(precio: u32, cantidad: u32, descuento: u32) -> u32 {
+    let subtotal = precio * cantidad;
+    subtotal - descuento
+}
+
+fn main() {
+    let total = calcular_total(125, 2, 30);
+    println!("Total: {} centavos", total);
+}
+```
+
+Salida esperada:
+
+```text
+Total: 220 centavos
+```
+
+La línea que define `subtotal` termina con `;`. En cambio, la expresión
+final `subtotal - descuento` va **sin punto y coma**: su valor es el que
+devuelve la función. En `main`, `total` recibe 220; recién entonces
+`println!` escribe el mensaje.
+
+## Predice la salida
+
+Sin cambiar la función, imagina la llamada `calcular_total(125, 2, 250)`.
+Anota la línea que mostraría `main`. ¿Se cumple la condición del descuento?
+
+<details>
+<summary>Comparar mi predicción</summary>
+
+La línea sería `Total: 0 centavos`. El subtotal es 250 y el descuento
+es igual al subtotal, no mayor. La función devuelve la diferencia: cero.
+
+</details>
+
+## Antes de avanzar
+
+Una llamada puede usar otros datos sin cambiar las operaciones de la función.
+Si quisieras cambiar únicamente el texto del recibo, ¿editarías `main`
+o `calcular_total`? Ubica la línea que respalda tu respuesta.
+
+- Tema anterior: [Tipos](02-tipos.qmd).
+- Siguiente paso: [Laboratorio 3 · Funciones](../laboratorios/03-funciones.qmd).

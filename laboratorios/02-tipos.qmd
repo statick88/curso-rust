@@ -1,0 +1,80 @@
+---
+title: "Laboratorio 2 · El subtotal en centavos"
+---
+
+## Objetivo
+
+Prepara una línea de recibo para la venta de tres carpetas. El número del
+recibo debe salir de un cálculo, no de escribir el resultado a mano.
+
+## Requisitos
+
+- [Fundamentos](../lecciones/01-fundamentos.qmd): declarar valores con `let` y mostrar un resultado.
+- [Tipos](../lecciones/02-tipos.qmd): anotar un entero con `: u32` y distinguir el tipo de la unidad.
+
+## Datos
+
+| Dato fijo | Valor | Unidad |
+|---|---:|---|
+| Precio de una carpeta | 250 | Centavos por carpeta |
+| Cantidad vendida | 3 | Carpetas |
+
+Usa solo estos datos. Son enteros no negativos y el subtotal cabe en `u32`.
+El cliente necesita el subtotal en centavos, sin descuentos.
+
+## Instrucciones
+
+1. Antes de programar, calcula cuánto aporta cada carpeta al subtotal y anota tu predicción.
+2. En `main.rs`, crea `main` y declara el precio y la cantidad con su tipo explícito.
+3. Calcula el subtotal a partir de esas dos variables. Guárdalo en una tercera variable de tipo `u32`.
+4. Muestra una sola línea con la etiqueta `Subtotal:`, seguida de un espacio, el valor y la palabra `centavos` separada por otro espacio.
+5. Compila con `rustc main.rs` y ejecuta `./main`. Compara la línea obtenida con tu predicción.
+
+## Entregables
+
+- **Fuente:** el archivo `main.rs` con las tres declaraciones y el mensaje.
+- **Salida:** la línea copiada de la ejecución, incluida la unidad.
+- **Razonamiento:** explica por qué `u32` sirve para estos datos y cómo se pasa de centavos por carpeta a centavos por compra.
+
+## Rúbrica manual (20 puntos)
+
+Suma los puntos de los logros que se observan en cada fila. Un logro ausente vale cero.
+
+| Criterio | Máximo | Asignación de puntos |
+|---|---:|---|
+| Datos y tipos | 6 | Por cada dato fijo: 1 por el valor correcto y 2 por la anotación `u32`. |
+| Subtotal | 5 | 3 por multiplicar las dos variables; 2 por guardar el producto con tipo explícito. |
+| Recibo | 5 | 3 por presentar la salida ejecutada con el valor correcto; 2 por la etiqueta y la unidad solicitadas. |
+| Explicación | 4 | 2 por justificar el tipo para estos números; 2 por explicar las unidades del producto. |
+
+## Solución
+
+<details>
+<summary>Comparar el programa, la salida y el razonamiento</summary>
+
+```rust
+fn main() {
+    let precio: u32 = 250;
+    let cantidad: u32 = 3;
+    let subtotal: u32 = precio * cantidad;
+
+    println!("Subtotal: {} centavos", subtotal);
+}
+```
+
+Salida esperada:
+
+```text
+Subtotal: 750 centavos
+```
+
+Cada una de las tres carpetas aporta 250 centavos. Los tres aportes suman
+750 centavos, no 750 carpetas. Tanto los datos como el producto son enteros
+pequeños no negativos; por eso caben en `u32`.
+
+</details>
+
+## Reflexión
+
+Si alguien leyera el precio como 250 dólares por carpeta, ¿qué cambiaría
+en su interpretación del recibo aunque el programa usara el mismo tipo?

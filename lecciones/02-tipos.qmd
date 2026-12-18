@@ -1,0 +1,76 @@
+---
+title: "Clase 2 · Contar productos y centavos con u32"
+---
+
+## Objetivo
+
+Calcula el subtotal de una compra y explica dos decisiones distintas:
+qué tipo de número usa el programa y qué cuenta cada número.
+
+## Conceptos
+
+Una tienda vende cuadernos a 125 centavos cada uno. Para registrar ese
+precio no necesitamos escribir una fracción: contamos centavos, no dólares.
+Para registrar la cantidad también contamos unidades enteras, pero esta vez
+las unidades son cuadernos.
+
+En Rust, `u32` es un tipo de entero sin signo de 32 bits: admite cero y
+enteros positivos hasta un límite. Los datos fijos de esta compra y su
+producto son pequeños y caben en ese tipo. Escribimos `: u32` después
+del nombre para dejar explícita esa elección, sin depender de que Rust
+la deduzca.
+
+| Nombre | Tipo | ¿Qué cuenta aquí? |
+|---|---|---|
+| `precio` | `u32` | Centavos por cuaderno. |
+| `cantidad` | `u32` | Cuadernos. |
+| `subtotal` | `u32` | Centavos por la compra completa. |
+
+El tipo no distingue dinero de productos. Somos nosotros quienes le damos
+sentido al `125` al decir «centavos por cuaderno».
+
+## Ejemplo guiado
+
+Sigue una compra de dos cuadernos. Lee cada declaración como «nombre, tipo,
+valor». En la tercera, el valor proviene de las dos anteriores.
+
+```rust
+fn main() {
+    let precio: u32 = 125;
+    let cantidad: u32 = 2;
+    let subtotal: u32 = precio * cantidad;
+
+    println!("Subtotal: {} centavos", subtotal);
+}
+```
+
+Salida esperada:
+
+```text
+Subtotal: 250 centavos
+```
+
+Cada cuaderno aporta 125 centavos. Al sumar ese precio dos veces obtenemos
+250 centavos. La multiplicación expresa esa misma cuenta en un solo paso.
+
+## Predice la salida
+
+Si la compra fuera de cuatro cuadernos al mismo precio, ¿qué línea verías?
+Escríbela con su unidad antes de abrir la respuesta.
+
+<details>
+<summary>Comparar mi predicción</summary>
+
+Verías `Subtotal: 500 centavos`: cuatro veces 125 son 500.
+Cambia el valor de `cantidad`, no su tipo ni la unidad del precio.
+
+</details>
+
+## Antes de avanzar
+
+`u32` indica cuáles son los números posibles; «centavos» indica cómo leer
+el resultado de esta compra. Si muestras solo `250` en un recibo, ¿qué
+información le falta a quien lo lee?
+
+- Practica en el [Laboratorio 2 · Tipos](../laboratorios/02-tipos.qmd).
+- Repasa [Fundamentos](01-fundamentos.qmd) o continúa con [Funciones](03-funciones.qmd).
