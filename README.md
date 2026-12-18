@@ -1,8 +1,9 @@
 # Curso Rust con Quarto
 
 Curso introductorio en español de Ecuador: problema, ejemplo guiado,
-predicción y retroalimentación. La primera clase cubre variables,
-cálculo e inmutabilidad.
+predicción y retroalimentación. Las tres unidades cubren fundamentos,
+tipos de datos y funciones. Cada unidad tiene una clase y un laboratorio
+con entregables, solución y rúbrica manual de 20 puntos.
 
 ## Requisito
 
@@ -46,8 +47,11 @@ Abre http://127.0.0.1:8000 y detén el servidor con Ctrl+C.
 | Archivo | Propósito |
 |---|---|
 | `_quarto.yml` | Libro HTML, navegación lateral, búsqueda, idioma `es-EC` y salida en `docs/`. |
-| `index.qmd` | Presentación del curso y método de aprendizaje. |
-| `lecciones/01-fundamentos.qmd` | Clase 1 y tres ejercicios con soluciones desplegables. |
+| `index.qmd` | Portada, requisitos y recorrido por las clases y los laboratorios. |
+| `lecciones/` | Clases: `01-fundamentos.qmd`, `02-tipos.qmd` y `03-funciones.qmd`. |
+| `laboratorios/` | Prácticas correspondientes: `01-tienda.qmd`, `02-tipos.qmd` y `03-funciones.qmd`. |
+| `about.qmd` y `license.qmd` | Autor, enfoque de enseñanza y condiciones de uso educativo y personal. |
+| `images/course-mark.svg` | Ícono local para la barra lateral y la pestaña del navegador. |
 | `themes/light.scss` | Tema claro Cosmo con acento óxido. |
 | `themes/dark.scss` | Tema oscuro Solar con acento cobre. |
 | `styles.css` | Estilos compartidos que respetan ambas paletas. |
@@ -94,7 +98,8 @@ python3 tests/test_course.py SitioGenerado -v
 
 Completa la revisión en el navegador:
 
-- Revisa la portada, Clase 1 y el enlace a Práctica.
+- Desde la portada, sigue cada enlace a su clase y laboratorio; revisa también el enlace a la práctica de la primera clase.
+- Localiza las páginas del autor y de la licencia en la navegación.
 - Comprueba la navegación lateral, la búsqueda y el cambio de tema claro/oscuro.
 - Abre y cierra las tres soluciones con el ratón y el teclado.
 - Prueba un ancho de 375 px; el código debe desplazarse dentro de su bloque.
@@ -106,8 +111,3 @@ Adaptado del [curso de Python de Diego Saavedra](https://github.com/statick88/Co
 libro con navegación lateral, búsqueda, salida en `docs/`, Cosmo claro y Solar oscuro.
 Las paletas SCSS locales están adaptadas a Rust; no son copias de las hojas de estilo originales.
 No se incluyeron capítulos de Python, extensiones externas ni descargas PDF/EPUB.
-
-## Alcance y estado
-
-Solo está escrita la primera clase. Tipos de datos y funciones es un tema
-propuesto, no una lección disponible.

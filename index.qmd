@@ -3,12 +3,11 @@ title: "Aprende Rust: comprende lo que construyes"
 description: "Curso introductorio en español de Ecuador, con ejemplos guiados y práctica."
 ---
 
-Del problema al código, sin saltarnos el razonamiento. Aprende con ejemplos,
-practica con intención y comprende los errores.
+Si estás empezando a programar, en este curso escribirás un programa en Rust que calcula el total de una compra. No necesitas conocer otro lenguaje: basta con saber multiplicar cantidades y restar un descuento.
 
 [Comenzar la primera clase](lecciones/01-fundamentos.qmd){.btn .btn-primary}
 
-Primera clase disponible. Esta página no ejecuta código Rust ni guarda respuestas.
+Para ejecutar los ejemplos, puedes usar Rust Playground en el navegador, sin instalar nada, o trabajar con Cargo en tu equipo. La primera clase explica ambas opciones.
 
 ## Cómo vamos a aprender {#metodo}
 
@@ -17,12 +16,20 @@ Primera clase disponible. Esta página no ejecuta código Rust ni guarda respues
 3. **Haz una predicción:** razona antes de ejecutar.
 4. **Contrasta y mejora:** revisa la solución y justifica tus decisiones.
 
-## Contenido disponible
+## Recorrido del curso {#contenido-disponible}
 
-[Clase 1 · Pensar un programa antes de escribirlo](lecciones/01-fundamentos.qmd):
-variables, cálculo, inmutabilidad y tres ejercicios con soluciones desplegables.
+Lee cada clase y resuelve su laboratorio antes de pasar a la siguiente unidad.
 
-[Ir a la práctica](lecciones/01-fundamentos.qmd#practica).
+| Unidad | Qué aprenderás | Laboratorio |
+|---|---|---|
+| 1. [Fundamentos](lecciones/01-fundamentos.qmd) | Distinguir los datos de la compra de los valores que calcula el programa. | [Un recibo con descuento](laboratorios/01-tienda.qmd) |
+| 2. [Tipos de datos](lecciones/02-tipos.qmd) | Usar `u32` y explicar qué representa cada número. | [El subtotal en centavos](laboratorios/02-tipos.qmd) |
+| 3. [Funciones](lecciones/03-funciones.qmd) | Escribir el cálculo una vez y aplicarlo a dos compras. | [Dos compras, una función](laboratorios/03-funciones.qmd) |
 
-El libro incluye navegación lateral, búsqueda y temas claro y oscuro.
-Los siguientes capítulos se incorporarán cuando su contenido esté preparado.
+¿Ya leíste la primera clase? [Ir a la práctica](lecciones/01-fundamentos.qmd#practica).
+
+## Cómo revisar tu trabajo
+
+Cada laboratorio tiene una rúbrica manual de **20 puntos**. Conserva tu código, la salida del programa y tu explicación. Compara esos entregables con cada criterio y suma los puntos que correspondan a la evidencia. Luego contrasta tu intento con la solución. Esta página no guarda respuestas ni asigna notas.
+
+[Sobre el curso y su autor](about.qmd) · [Licencia de uso](license.qmd)

@@ -9,19 +9,37 @@ lang: es-EC
 book:
   title: "Curso Rust"
   subtitle: "Aprende construyendo, con criterio de ingeniería"
+  author: Diego Saavedra
+  repo-url: https://github.com/statick88/curso-rust
+  repo-branch: main
+  favicon: images/course-mark.svg
   reader-mode: true
   back-to-top-navigation: true
   page-navigation: true
   search: true
   sidebar:
+    logo: images/course-mark.svg
     search: true
     collapse-level: 1
     pinned: true
   chapters:
     - index.qmd
-    - part: "Fundamentos"
+    - part: "Unidad 1 · Fundamentos"
       chapters:
         - lecciones/01-fundamentos.qmd
+    - part: "Unidad 2 · Tipos de datos"
+      chapters:
+        - lecciones/02-tipos.qmd
+    - part: "Unidad 3 · Funciones"
+      chapters:
+        - lecciones/03-funciones.qmd
+    - part: "Laboratorios"
+      chapters:
+        - laboratorios/01-tienda.qmd
+        - laboratorios/02-tipos.qmd
+        - laboratorios/03-funciones.qmd
+    - about.qmd
+    - license.qmd
   page-footer:
     left: "Curso Rust · Español de Ecuador"
     right: "Creado con Quarto"

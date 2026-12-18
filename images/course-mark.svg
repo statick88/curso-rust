@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-labelledby="titulo">
+  <title id="titulo">Curso Rust: símbolo de terminal</title>
+  <rect x="1" y="1" width="30" height="30" rx="6" fill="#572f24" stroke="#ffd7aa" stroke-width="2"/>
+  <path d="m8 10 6 6-6 6m10 0h6" fill="none" stroke="#fff5e9" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

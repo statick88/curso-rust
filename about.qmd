@@ -1,0 +1,12 @@
+---
+title: "Sobre el curso y su autor"
+numbered: false
+---
+
+Diego Saavedra es el autor de este curso introductorio de Rust en español de Ecuador.
+
+Las tres unidades parten de una pregunta: ¿cuánto debe pagar una persona por su compra? Primero separas los datos del cálculo; después eliges cómo representar las cantidades y, por último, reúnes el cálculo en una función que puedes usar con otras compras.
+
+En cada laboratorio, anota qué esperas obtener antes de ejecutar el programa. Si el recibo no coincide con tu predicción, revisa los datos, las operaciones y las unidades. La explicación de esa revisión también forma parte del aprendizaje: el número final no cuenta toda la historia.
+
+Consulta el [recorrido del curso](index.qmd#contenido-disponible) o las [condiciones de uso](license.qmd). Para señalar un error, puedes abrir una [incidencia en el repositorio del curso](https://github.com/statick88/curso-rust/issues).

@@ -1,0 +1,10 @@
+---
+title: "Licencia de uso del curso"
+numbered: false
+---
+
+Este curso es propiedad de Diego Saavedra. Puedes utilizar el material con fines educativos o personales y modificar los ejemplos para aprender.
+
+Necesitas el permiso explícito del autor para redistribuir el material, venderlo, usarlo con fines comerciales o compartirlo fuera del hogar o del aula. No puedes presentar el material como propio.
+
+Para solicitar permiso, escribe a [Diego Saavedra](mailto:dsaavedra88@gmail.com).
