@@ -1,0 +1,44 @@
+project:
+  type: book
+  output-dir: docs
+  resources:
+    - .nojekyll
+
+lang: es-EC
+
+book:
+  title: "Curso Rust"
+  subtitle: "Aprende construyendo, con criterio de ingeniería"
+  reader-mode: true
+  back-to-top-navigation: true
+  page-navigation: true
+  search: true
+  sidebar:
+    search: true
+    collapse-level: 1
+    pinned: true
+  chapters:
+    - index.qmd
+    - part: "Fundamentos"
+      chapters:
+        - lecciones/01-fundamentos.qmd
+  page-footer:
+    left: "Curso Rust · Español de Ecuador"
+    right: "Creado con Quarto"
+
+format:
+  html:
+    theme:
+      light:
+        - cosmo
+        - themes/light.scss
+      dark:
+        - solar
+        - themes/dark.scss
+    respect-user-color-scheme: true
+    css: styles.css
+    toc: true
+    toc-title: "En esta página"
+    number-sections: false
+    code-copy: true
+    link-external-icon: true

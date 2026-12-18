@@ -1,0 +1,37 @@
+/* Let Quarto manage each theme's colors, navigation, and syntax highlighting. */
+body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.7;
+}
+h1, h2, h3 {
+  text-wrap: balance;
+}
+h1 {
+  letter-spacing: -.035em;
+}
+a {
+  text-underline-offset: .2em;
+}
+:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 4px;
+}
+details {
+  padding-inline: .75rem;
+  border-inline-start: 2px solid currentColor;
+}
+details > summary {
+  min-height: 44px;
+  padding-block: .5rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+div.sourceCode, pre {
+  max-width: 100%;
+  overflow-x: auto;
+}
+@media print {
+  .navbar, #TOC, .btn, .code-copy-button {
+    display: none;
+  }
+}

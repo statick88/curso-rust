@@ -1,0 +1,7 @@
+.playwright-mcp/
+__pycache__/
+/.quarto/
+/_site/
+/.tools/
+
+**/*.quarto_ipynb

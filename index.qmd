@@ -1,0 +1,28 @@
+---
+title: "Aprende Rust: comprende lo que construyes"
+description: "Curso introductorio en español de Ecuador, con ejemplos guiados y práctica."
+---
+
+Del problema al código, sin saltarnos el razonamiento. Aprende con ejemplos,
+practica con intención y comprende los errores.
+
+[Comenzar la primera clase](lecciones/01-fundamentos.qmd){.btn .btn-primary}
+
+Primera clase disponible. Esta página no ejecuta código Rust ni guarda respuestas.
+
+## Cómo vamos a aprender {#metodo}
+
+1. **Plantea el problema:** identifica datos, proceso y resultado.
+2. **Lee un ejemplo:** explica qué hace cada instrucción.
+3. **Haz una predicción:** razona antes de ejecutar.
+4. **Contrasta y mejora:** revisa la solución y justifica tus decisiones.
+
+## Contenido disponible
+
+[Clase 1 · Pensar un programa antes de escribirlo](lecciones/01-fundamentos.qmd):
+variables, cálculo, inmutabilidad y tres ejercicios con soluciones desplegables.
+
+[Ir a la práctica](lecciones/01-fundamentos.qmd#practica).
+
+El libro incluye navegación lateral, búsqueda y temas claro y oscuro.
+Los siguientes capítulos se incorporarán cuando su contenido esté preparado.
