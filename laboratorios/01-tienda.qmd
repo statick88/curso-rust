@@ -1,0 +1,114 @@
+---
+title: "Laboratorio 1 · Un recibo con descuento"
+---
+
+Una clienta compra cuatro artículos del mismo precio y recibe un descuento
+por toda la compra. Tu tarea es imprimir un recibo de dos líneas: cuánto
+costaba la compra antes del descuento y cuánto debe pagar la clienta.
+
+## Objetivos
+
+Al terminar, podrás:
+
+- Distinguir los datos que conoces al inicio de los valores que debes calcular.
+- Escribir y ejecutar un programa que muestre ambos importes en centavos.
+- Explicar por qué obtener un total distinto del subtotal no requiere cambiar el subtotal.
+
+## Datos de la compra
+
+| Nombre | Valor | Qué representa |
+|---|---:|---|
+| `precio` | 1200 | Centavos por un artículo. |
+| `cantidad` | 4 | Número de artículos. |
+| `descuento` | 800 | Centavos que se restan **una sola vez** por la compra. |
+
+Usa enteros: un dólar equivale a 100 centavos, así que `1200` representa
+12 dólares, no 1200 dólares. Conserva los centavos hasta imprimir el recibo.
+
+**Condiciones del caso:** ningún dato es negativo y el descuento es menor o
+igual que el subtotal. Los datos de la tabla ya cumplen estas condiciones.
+Escríbelos directamente en el programa; no necesitas pedir datos por teclado
+ni comprobar condiciones en el código.
+
+## Instrucciones
+
+1. **Predice.** En papel, calcula el costo de los cuatro artículos. A ese
+   importe réstale el descuento. Anota ambos números antes de ejecutar nada.
+2. **Prepara el programa.** Abre [Rust Playground](https://play.rust-lang.org/)
+   o crea otro proyecto con Cargo siguiendo la [clase de fundamentos](../lecciones/01-fundamentos.qmd).
+   Empieza con este programa y escribe tus instrucciones entre las llaves:
+
+   ```rust
+   fn main() {
+   }
+   ```
+
+3. **Representa la compra.** Usa `let` para darle un nombre a cada dato.
+   Calcula `subtotal` a partir del precio y la cantidad. Después calcula
+   `total` a partir del subtotal y el descuento, sin reasignar ningún valor.
+4. **Imprime el recibo.** Usa dos veces `println!`. Pon la etiqueta `Subtotal:`
+   en la primera línea y `Total a pagar:` en la segunda. Después de cada
+   etiqueta muestra un espacio, el valor calculado y la palabra `centavos`
+   separada por otro espacio.
+5. **Contrasta.** Pulsa **Run** en el navegador o guarda `src/main.rs` y usa
+   `cargo run` en la carpeta del proyecto. Si el subtotal coincide con tu
+   predicción pero el total no, revisa cuántas veces aplicaste el descuento.
+
+## Entregables
+
+- **Código:** entrega el contenido completo de `main.rs`, incluido `fn main()`.
+- **Salida observada:** copia las dos líneas que imprimió tu programa, no tu
+  predicción ni los mensajes de compilación.
+- **Explicación breve:** en tres o cuatro oraciones, identifica los datos,
+  describe el proceso y explica qué resultado debe leer la clienta para pagar.
+  Usa una línea de tu código para justificar por qué no necesitas `mut`.
+
+## Rúbrica de revisión manual · 20 puntos
+
+Revisa tu entrega antes de abrir la solución. Suma solo los puntos de las
+evidencias presentes; cada fila indica cómo asignar crédito parcial.
+
+| Criterio | Máximo | Evidencia y crédito parcial |
+|---|---:|---|
+| Datos del caso | 3 | 1 por cada dato declarado con el valor y el significado de la tabla. |
+| Cálculos | 6 | 3 por obtener el subtotal multiplicando precio y cantidad; 3 por obtener el total restando el descuento una sola vez al subtotal. |
+| Programa y recibo | 5 | 1 por entregar un `main` que compila; 2 por cada línea observada: 1 por el importe correcto y 1 por su etiqueta y unidad en la posición indicada. |
+| Razonamiento | 6 | 1 por identificar los datos, 1 por explicar la multiplicación, 1 por explicar la resta y 1 por identificar el importe a pagar. Suma 1 por señalar dónde se lee el subtotal y 1 por explicar por qué crear el total no lo reasigna. |
+
+<details>
+<summary>Comparar con una solución explicada</summary>
+
+```rust
+fn main() {
+    let precio = 1200;
+    let cantidad = 4;
+    let descuento = 800;
+
+    let subtotal = precio * cantidad;
+    let total = subtotal - descuento;
+
+    println!("Subtotal: {} centavos", subtotal);
+    println!("Total a pagar: {} centavos", total);
+}
+```
+
+Salida del programa:
+
+```text
+Subtotal: 4800 centavos
+Total a pagar: 4000 centavos
+```
+
+Los tres datos describen la compra antes de calcular el recibo. Cuatro
+artículos de 1200 centavos cuestan 4800 centavos; al descontar 800 quedan
+4000 por pagar. En `let total = subtotal - descuento;` se lee `subtotal`,
+pero el resultado recibe un nombre nuevo. Por eso `subtotal` conserva 4800
+y todavía lo puedes imprimir sin volver a calcularlo.
+
+</details>
+
+## Reflexión
+
+Imagina que la clienta te pregunta por qué aparecen dos importes distintos.
+¿Qué línea de tu programa usarías para explicarle la diferencia? Si se elimina
+el descuento, ¿qué dato cambiarías y qué línea del recibo conservaría su valor?

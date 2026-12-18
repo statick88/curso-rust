@@ -38,6 +38,31 @@ fn main() {
 | `println!` | Es una macro que muestra un mensaje en la terminal. |
 | `{}` | Indica dónde insertar el valor de `total`. |
 
+### Ejecuta tu primer programa
+
+Antes de ejecutarlo, anota qué número esperas ver. Elige una de estas rutas:
+
+- **En el navegador:** abre [Rust Playground](https://play.rust-lang.org/),
+  reemplaza el ejemplo del editor por el programa completo de la tienda y pulsa **Run**.
+- **En tu equipo, si ya tienes Cargo:** abre la terminal en tu carpeta de trabajo,
+  fuera del curso. Crea un proyecto nuevo para no sobrescribir tus ejercicios:
+
+  ```bash
+  cargo new mi_primera_tienda
+  cd mi_primera_tienda
+  ```
+
+  Si ese nombre ya existe, elige uno nuevo en ambos comandos. Abre `src/main.rs`
+  en tu editor, reemplaza su contenido por el programa de la tienda y guárdalo.
+  Desde la terminal del proyecto, ejecuta:
+
+  ```bash
+  cargo run
+  ```
+
+Compara la línea que imprime el programa con tu predicción. Los mensajes de
+compilación de Cargo no forman parte de la salida de la tienda.
+
 Salida esperada:
 
 ```text
@@ -129,4 +154,5 @@ no reasignamos `total`.
 
 Si todavía no, cambia los números y repite la predicción.
 
-**Próximo tema propuesto:** tipos de datos y funciones. Todavía no publicado.
+Pon a prueba tu explicación en el [laboratorio de la tienda](../laboratorios/01-tienda.qmd).
+Después, continúa con la [clase sobre tipos de datos](02-tipos.qmd).
