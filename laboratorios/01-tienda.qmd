@@ -1,6 +1,4 @@
----
-title: "Laboratorio 1 · Un recibo con descuento"
----
+# Laboratorio 1 · Un recibo con descuento {#sec-laboratorios-01-tienda}
 
 Una clienta compra cuatro artículos del mismo precio y recibe un descuento
 por toda la compra. Tu tarea es imprimir un recibo de dos líneas: cuánto
@@ -35,7 +33,7 @@ ni comprobar condiciones en el código.
 1. **Predice.** En papel, calcula el costo de los cuatro artículos. A ese
    importe réstale el descuento. Anota ambos números antes de ejecutar nada.
 2. **Prepara el programa.** Abre [Rust Playground](https://play.rust-lang.org/)
-   o crea otro proyecto con Cargo siguiendo la [clase de fundamentos](../lecciones/01-fundamentos.qmd).
+   o crea otro proyecto con Cargo siguiendo la [clase de fundamentos](../lecciones/01-fundamentos.qmd#sec-lecciones-01-fundamentos).
    Empieza con este programa y escribe tus instrucciones entre las llaves:
 
    ```rust

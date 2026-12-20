@@ -70,7 +70,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
+<link href="../lecciones/02-tipos.html" rel="next">
 <link href="../index.html" rel="prev">
+<link href="../images/course-mark.svg" rel="icon" type="image/svg+xml">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -307,7 +309,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Hilo de Ariadna"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../lecciones/01-fundamentos.html">Fundamentos</a></li><li class="breadcrumb-item"><a href="../lecciones/01-fundamentos.html"><span class="chapter-title">Clase 1 · Pensar un programa antes de escribirlo</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Hilo de Ariadna"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../lecciones/01-fundamentos.html">Unidad 1 · Fundamentos</a></li><li class="breadcrumb-item"><a href="../lecciones/01-fundamentos.html"><span class="chapter-title">Clase 1 · Pensar un programa antes de escribirlo</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Buscar" onclick="window.quartoOpenSearch();">
@@ -320,10 +322,32 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
 <!-- sidebar -->
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Sitio web">
-    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="../index.html" class="sidebar-logo-link">
+      <img src="../images/course-mark.svg" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../images/course-mark.svg" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
     <div class="sidebar-title mb-0 py-0">
       <a href="../">Curso Rust</a> 
-        <div class="sidebar-tools-main">
+        <div class="sidebar-tools-main tools-wide">
+    <a href="https://github.com/statick88/curso-rust" title="Ejecutar el código" class="quarto-navigation-tool px-1" aria-label="Ejecutar el código"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Descargar" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Descargar"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="../curso-rust.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Descargar PDF
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="../curso-rust.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Descargar ePub
+            </a>
+          </li>
+      </ul>
+    </div>
   <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Alternar modo oscuro" aria-label="Alternar modo oscuro"><i class="bi"></i></button>
   <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Alternar modo lector">
   <div class="quarto-reader-toggle-btn">
@@ -348,7 +372,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
- <span class="menu-text" id="quarto-sidebar-section-1-label">Fundamentos</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Unidad 1 · Fundamentos</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
       <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
@@ -358,6 +382,65 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
       </ul>
   </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Unidad 2 · Tipos de datos</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lecciones/02-tipos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Clase 2 · Contar productos y centavos con u32</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Unidad 3 · Funciones</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lecciones/03-funciones.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Clase 3 · Reutilizar el cálculo de una compra</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Laboratorios</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../laboratorios/01-tienda.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Laboratorio 1 · Un recibo con descuento</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../laboratorios/02-tipos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Laboratorio 2 · El subtotal en centavos</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../laboratorios/03-funciones.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Laboratorio 3 · Dos compras, una función</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../about.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Sobre el curso y su autor</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../license.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Licencia de uso del curso</span></a>
+  </div>
+</li>
     </ul>
     </div>
 </nav>
@@ -369,7 +452,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
    
   <ul>
   <li><a href="#el-problema" id="toc-el-problema" class="nav-link active" data-scroll-target="#el-problema">1. El problema</a></li>
-  <li><a href="#la-solución-en-rust" id="toc-la-solución-en-rust" class="nav-link" data-scroll-target="#la-solución-en-rust">2. La solución en Rust</a></li>
+  <li><a href="#la-solución-en-rust" id="toc-la-solución-en-rust" class="nav-link" data-scroll-target="#la-solución-en-rust">2. La solución en Rust</a>
+  <ul class="collapse">
+  <li><a href="#ejecuta-tu-primer-programa" id="toc-ejecuta-tu-primer-programa" class="nav-link" data-scroll-target="#ejecuta-tu-primer-programa">Ejecuta tu primer programa</a></li>
+  </ul></li>
   <li><a href="#qué-puede-cambiar" id="toc-qué-puede-cambiar" class="nav-link" data-scroll-target="#qué-puede-cambiar">3. Qué puede cambiar</a></li>
   <li><a href="#practica" id="toc-practica" class="nav-link" data-scroll-target="#practica">Tu práctica</a></li>
   <li><a href="#ejercicio-1-predice-la-salida" id="toc-ejercicio-1-predice-la-salida" class="nav-link" data-scroll-target="#ejercicio-1-predice-la-salida">Ejercicio 1 · Predice la salida</a></li>
@@ -383,9 +469,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <main class="content" id="quarto-document-content" tabindex="-1">
 
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Hilo de Ariadna"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../lecciones/01-fundamentos.html">Fundamentos</a></li><li class="breadcrumb-item"><a href="../lecciones/01-fundamentos.html"><span class="chapter-title">Clase 1 · Pensar un programa antes de escribirlo</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Hilo de Ariadna"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../lecciones/01-fundamentos.html">Unidad 1 · Fundamentos</a></li><li class="breadcrumb-item"><a href="../lecciones/01-fundamentos.html"><span class="chapter-title">Clase 1 · Pensar un programa antes de escribirlo</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-title">Clase 1 · Pensar un programa antes de escribirlo</span></h1>
+<h1 class="title"><span id="sec-lecciones-01-fundamentos" class="quarto-section-identifier"><span class="chapter-title">Clase 1 · Pensar un programa antes de escribirlo</span></span></h1>
 </div>
 
 
@@ -469,6 +555,18 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </tr>
 </tbody>
 </table>
+<section id="ejecuta-tu-primer-programa" class="level3">
+<h3 class="anchored" data-anchor-id="ejecuta-tu-primer-programa">Ejecuta tu primer programa</h3>
+<p>Antes de ejecutarlo, anota qué número esperas ver. Elige una de estas rutas:</p>
+<ul>
+<li><p><strong>En el navegador:</strong> abre <a href="https://play.rust-lang.org/">Rust Playground</a>, reemplaza el ejemplo del editor por el programa completo de la tienda y pulsa <strong>Run</strong>.</p></li>
+<li><p><strong>En tu equipo, si ya tienes Cargo:</strong> abre la terminal en tu carpeta de trabajo, fuera del curso. Crea un proyecto nuevo para no sobrescribir tus ejercicios:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">cargo</span> new mi_primera_tienda</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> mi_primera_tienda</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Si ese nombre ya existe, elige uno nuevo en ambos comandos. Abre <code>src/main.rs</code> en tu editor, reemplaza su contenido por el programa de la tienda y guárdalo. Desde la terminal del proyecto, ejecuta:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">cargo</span> run</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div></li>
+</ul>
+<p>Compara la línea que imprime el programa con tu predicción. Los mensajes de compilación de Cargo no forman parte de la salida de la tienda.</p>
 <p>Salida esperada:</p>
 <pre class="text"><code>Total a pagar: 4500</code></pre>
 <div class="callout callout-style-default callout-note callout-titled">
@@ -486,14 +584,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </section>
+</section>
 <section id="qué-puede-cambiar" class="level2">
 <h2 class="anchored" data-anchor-id="qué-puede-cambiar">3. Qué puede cambiar</h2>
 <p>Las variables declaradas con <code>let</code> son <strong>inmutables por defecto</strong>: no puedes asignarles otro valor después.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode rust code-with-copy"><code class="sourceCode rust"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="kw">let</span> cantidad <span class="op">=</span> <span class="dv">3</span><span class="op">;</span></span>
-<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>cantidad <span class="op">=</span> <span class="dv">4</span><span class="op">;</span> <span class="co">// Error: la variable es inmutable.</span></span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode rust code-with-copy"><code class="sourceCode rust"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="kw">let</span> cantidad <span class="op">=</span> <span class="dv">3</span><span class="op">;</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>cantidad <span class="op">=</span> <span class="dv">4</span><span class="op">;</span> <span class="co">// Error: la variable es inmutable.</span></span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Si el problema requiere cambiar el valor, indica esa decisión con <code>mut</code>:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode rust code-with-copy"><code class="sourceCode rust"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="kw">let</span> <span class="kw">mut</span> cantidad <span class="op">=</span> <span class="dv">3</span><span class="op">;</span></span>
-<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>cantidad <span class="op">=</span> <span class="dv">4</span><span class="op">;</span></span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode rust code-with-copy"><code class="sourceCode rust"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="kw">let</span> <span class="kw">mut</span> cantidad <span class="op">=</span> <span class="dv">3</span><span class="op">;</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>cantidad <span class="op">=</span> <span class="dv">4</span><span class="op">;</span></span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
 <p>No agregues <code>mut</code> por costumbre. Úsalo cuando la variable necesite cambiar.</p>
 </section>
 <section id="practica" class="level2">
@@ -518,8 +617,8 @@ Ver solución del ejercicio 1
 <summary>
 Ver solución del ejercicio 2
 </summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode rust code-with-copy"><code class="sourceCode rust"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="kw">let</span> descuento <span class="op">=</span> <span class="dv">500</span><span class="op">;</span></span>
-<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="kw">let</span> total_final <span class="op">=</span> total <span class="op">-</span> descuento<span class="op">;</span></span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode rust code-with-copy"><code class="sourceCode rust"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="kw">let</span> descuento <span class="op">=</span> <span class="dv">500</span><span class="op">;</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="kw">let</span> total_final <span class="op">=</span> total <span class="op">-</span> descuento<span class="op">;</span></span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Con el total anterior, el resultado es <code>3500</code>. En este ejercicio el descuento es menor que el total.</p>
 </details>
 </section>
@@ -537,7 +636,7 @@ Ver solución del ejercicio 3
 <h2 class="anchored" data-anchor-id="antes-de-avanzar">Antes de avanzar</h2>
 <p>¿Puedes explicar el programa sin leer la solución? ¿Puedes justificar cuándo usarías <code>mut</code>?</p>
 <p>Si todavía no, cambia los números y repite la predicción.</p>
-<p><strong>Próximo tema propuesto:</strong> tipos de datos y funciones. Todavía no publicado.</p>
+<p>Pon a prueba tu explicación en el <a href="../laboratorios/01-tienda.html#sec-laboratorios-01-tienda">laboratorio de la tienda</a>. Después, continúa con la <a href="../lecciones/02-tipos.html#sec-lecciones-02-tipos">clase sobre tipos de datos</a>.</p>
 
 
 </section>
@@ -1076,6 +1175,9 @@ Ver solución del ejercicio 3
       </a>          
   </div>
   <div class="nav-page nav-page-next">
+      <a href="../lecciones/02-tipos.html" class="pagination-link" aria-label="Clase 2 · Contar productos y centavos con u32">
+        <span class="nav-page-text"><span class="chapter-title">Clase 2 · Contar productos y centavos con u32</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
   </div>
 </nav>
 </div> <!-- /content -->

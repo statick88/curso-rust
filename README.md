@@ -7,7 +7,8 @@ con entregables, solución y rúbrica manual de 20 puntos.
 
 ## Requisito
 
-Instala [Quarto CLI](https://quarto.org/docs/get-started/).
+Usa [Quarto CLI](https://quarto.org/docs/get-started/) 1.11 o posterior (versión de referencia: 1.11.9).
+Quarto incluye Typst para generar el PDF; no necesitas instalar TeX.
 Verifica la instalación con `quarto --version`. Si usas una copia local del proyecto,
 sustituye `quarto` en los comandos por `.tools/quarto-<version>/bin/quarto`.
 Reemplaza `<version>` por el número de la versión instalada.
@@ -32,7 +33,8 @@ No abras ni edites un HTML en la raíz: la fuente del curso es `index.qmd`.
 quarto render
 ```
 
-El resultado se genera en `docs/`.
+Sin `--to`, Quarto genera los tres formatos: el sitio `docs/index.html`,
+`docs/curso-rust.pdf` y `docs/curso-rust.epub`.
 Para revisarlo sin el servidor de vista previa:
 
 ```sh
@@ -46,7 +48,7 @@ Abre http://127.0.0.1:8000 y detén el servidor con Ctrl+C.
 
 | Archivo | Propósito |
 |---|---|
-| `_quarto.yml` | Libro HTML, navegación lateral, búsqueda, idioma `es-EC` y salida en `docs/`. |
+| `_quarto.yml` | Formatos HTML, Typst (PDF) y EPUB, navegación lateral, búsqueda, idioma `es-EC` y salida en `docs/`. |
 | `index.qmd` | Portada, requisitos y recorrido por las clases y los laboratorios. |
 | `lecciones/` | Clases: `01-fundamentos.qmd`, `02-tipos.qmd` y `03-funciones.qmd`. |
 | `laboratorios/` | Prácticas correspondientes: `01-tienda.qmd`, `02-tipos.qmd` y `03-funciones.qmd`. |
@@ -56,7 +58,8 @@ Abre http://127.0.0.1:8000 y detén el servidor con Ctrl+C.
 | `themes/dark.scss` | Tema oscuro Solar con acento cobre. |
 | `styles.css` | Estilos compartidos que respetan ambas paletas. |
 | `.nojekyll` | Evita el procesamiento Jekyll en GitHub Pages. |
-| `docs/` | HTML y recursos generados después de ejecutar `quarto render`. |
+| `filters/portable-details.lua` | Conserva los controles nativos `details`/`summary` en HTML. En las descargas quita solo esas etiquetas para que las soluciones sean visibles sin interacción. |
+| `docs/` | Sitio y libros descargables generados con `quarto render`. |
 
 Las respuestas no se guardan y los ejemplos Rust no se ejecutan en el navegador.
 
@@ -84,21 +87,33 @@ Referencia: [Publicación Quarto en GitHub Pages](https://quarto.org/docs/publis
 
 ## Verificación
 
-Desde la raíz, comprueba las fuentes sin instalar Quarto ni generar HTML:
+Desde la raíz, verifica las fuentes, los ejemplos con `rustc` y el filtro con Pandoc sin generar el libro.
+Las pruebas usan `.tools/quarto-1.11.9/bin/quarto`; si usas otra instalación, indica su ruta con
+`export QUARTO_BIN="$(command -v quarto)"`.
 
 ```sh
 python3 -m unittest discover -s tests -v
 ```
 
-Después de generar `docs/`, comprueba el enlace a la práctica en el HTML local:
+Después de `quarto render`, verifica el enlace a la práctica, las descargas desde páginas internas
+y el contenido del PDF y del EPUB. Para extraer el texto del PDF se requiere `pdftotext` (Poppler):
 
 ```sh
 python3 tests/test_course.py SitioGenerado -v
+python3 tests/test_exports.py LibroGenerado -v
 ```
+
+Estas pruebas revisan el material publicado, no califican entregas. Para evaluar el trabajo del estudiante,
+usa la rúbrica manual de cada laboratorio.
+
+Si ya usas Playwright CLI, abre la portada del curso (local o pública) en la sesión existente.
+Desde la raíz del repositorio, ejecuta `playwright-cli run-code --filename tests/browser_mobile.js`
+para verificar las tablas del laboratorio de funciones a 375 y 1440 px. La herramienta es opcional.
 
 Completa la revisión en el navegador:
 
 - Desde la portada, sigue cada enlace a su clase y laboratorio; revisa también el enlace a la práctica de la primera clase.
+- Desde un laboratorio, descarga ambos libros; ábrelos sin conexión y lee la solución completa.
 - Localiza las páginas del autor y de la licencia en la navegación.
 - Comprueba la navegación lateral, la búsqueda y el cambio de tema claro/oscuro.
 - Abre y cierra las tres soluciones con el ratón y el teclado.
@@ -110,4 +125,12 @@ Completa la revisión en el navegador:
 Adaptado del [curso de Python de Diego Saavedra](https://github.com/statick88/Course_of_python/blob/main/_quarto.yml):
 libro con navegación lateral, búsqueda, salida en `docs/`, Cosmo claro y Solar oscuro.
 Las paletas SCSS locales están adaptadas a Rust; no son copias de las hojas de estilo originales.
-No se incluyeron capítulos de Python, extensiones externas ni descargas PDF/EPUB.
+No se incluyeron capítulos de Python, extensiones externas.
+
+## Enlaces entre capítulos
+
+Conserva un identificador explícito en el encabezado principal de cada capítulo,
+por ejemplo `# Título {#sec-lecciones-02-tipos}`. Los enlaces a otro capítulo
+incluyen su destino: `lecciones/02-tipos.qmd#sec-lecciones-02-tipos`.
+Así Quarto puede convertirlos en navegación interna para HTML, PDF y EPUB,
+sin depender de que el lector tenga los archivos fuente.

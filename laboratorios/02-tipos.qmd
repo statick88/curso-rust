@@ -1,6 +1,4 @@
----
-title: "Laboratorio 2 · El subtotal en centavos"
----
+# Laboratorio 2 · El subtotal en centavos {#sec-laboratorios-02-tipos}
 
 ## Objetivo
 
@@ -9,8 +7,8 @@ recibo debe salir de un cálculo, no de escribir el resultado a mano.
 
 ## Requisitos
 
-- [Fundamentos](../lecciones/01-fundamentos.qmd): declarar valores con `let` y mostrar un resultado.
-- [Tipos](../lecciones/02-tipos.qmd): anotar un entero con `: u32` y distinguir el tipo de la unidad.
+- [Fundamentos](../lecciones/01-fundamentos.qmd#sec-lecciones-01-fundamentos): declarar valores con `let` y mostrar un resultado.
+- [Tipos](../lecciones/02-tipos.qmd#sec-lecciones-02-tipos): anotar un entero con `: u32` y distinguir el tipo de la unidad.
 
 ## Datos
 

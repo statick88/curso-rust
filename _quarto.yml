@@ -6,7 +6,12 @@ project:
 
 lang: es-EC
 
+filters:
+  - filters/portable-details.lua
+
 book:
+  output-file: curso-rust
+  downloads: [pdf, epub]
   title: "Curso Rust"
   subtitle: "Aprende construyendo, con criterio de ingeniería"
   author: Diego Saavedra
@@ -60,3 +65,5 @@ format:
     number-sections: false
     code-copy: true
     link-external-icon: true
+  typst: default
+  epub: default

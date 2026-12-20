@@ -1,7 +1,8 @@
 ---
-title: "Licencia de uso del curso"
 numbered: false
 ---
+
+# Licencia de uso del curso {#sec-license}
 
 Este curso es propiedad de Diego Saavedra. Puedes utilizar el material con fines educativos o personales y modificar los ejemplos para aprender.
 

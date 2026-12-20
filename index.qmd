@@ -1,11 +1,12 @@
 ---
-title: "Aprende Rust: comprende lo que construyes"
 description: "Curso introductorio en español de Ecuador, con ejemplos guiados y práctica."
 ---
 
+# Aprende Rust: comprende lo que construyes {#sec-index}
+
 Si estás empezando a programar, en este curso escribirás un programa en Rust que calcula el total de una compra. No necesitas conocer otro lenguaje: basta con saber multiplicar cantidades y restar un descuento.
 
-[Comenzar la primera clase](lecciones/01-fundamentos.qmd){.btn .btn-primary}
+[Comenzar la primera clase](lecciones/01-fundamentos.qmd#sec-lecciones-01-fundamentos){.btn .btn-primary}
 
 Para ejecutar los ejemplos, puedes usar Rust Playground en el navegador, sin instalar nada, o trabajar con Cargo en tu equipo. La primera clase explica ambas opciones.
 
@@ -22,9 +23,9 @@ Lee cada clase y resuelve su laboratorio antes de pasar a la siguiente unidad.
 
 | Unidad | Qué aprenderás | Laboratorio |
 |---|---|---|
-| 1. [Fundamentos](lecciones/01-fundamentos.qmd) | Distinguir los datos de la compra de los valores que calcula el programa. | [Un recibo con descuento](laboratorios/01-tienda.qmd) |
-| 2. [Tipos de datos](lecciones/02-tipos.qmd) | Usar `u32` y explicar qué representa cada número. | [El subtotal en centavos](laboratorios/02-tipos.qmd) |
-| 3. [Funciones](lecciones/03-funciones.qmd) | Escribir el cálculo una vez y aplicarlo a dos compras. | [Dos compras, una función](laboratorios/03-funciones.qmd) |
+| 1. [Fundamentos](lecciones/01-fundamentos.qmd#sec-lecciones-01-fundamentos) | Distinguir los datos de la compra de los valores que calcula el programa. | [Un recibo con descuento](laboratorios/01-tienda.qmd#sec-laboratorios-01-tienda) |
+| 2. [Tipos de datos](lecciones/02-tipos.qmd#sec-lecciones-02-tipos) | Usar `u32` y explicar qué representa cada número. | [El subtotal en centavos](laboratorios/02-tipos.qmd#sec-laboratorios-02-tipos) |
+| 3. [Funciones](lecciones/03-funciones.qmd#sec-lecciones-03-funciones) | Escribir el cálculo una vez y aplicarlo a dos compras. | [Dos compras, una función](laboratorios/03-funciones.qmd#sec-laboratorios-03-funciones) |
 
 ¿Ya leíste la primera clase? [Ir a la práctica](lecciones/01-fundamentos.qmd#practica).
 
@@ -32,4 +33,4 @@ Lee cada clase y resuelve su laboratorio antes de pasar a la siguiente unidad.
 
 Cada laboratorio tiene una rúbrica manual de **20 puntos**. Conserva tu código, la salida del programa y tu explicación. Compara esos entregables con cada criterio y suma los puntos que correspondan a la evidencia. Luego contrasta tu intento con la solución. Esta página no guarda respuestas ni asigna notas.
 
-[Sobre el curso y su autor](about.qmd) · [Licencia de uso](license.qmd)
+[Sobre el curso y su autor](about.qmd#sec-about) · [Licencia de uso](license.qmd#sec-license)

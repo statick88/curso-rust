@@ -30,6 +30,13 @@ div.sourceCode, pre {
   max-width: 100%;
   overflow-x: auto;
 }
+@media screen and (max-width: 600px) {
+  main table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+}
 @media print {
   .navbar, #TOC, .btn, .code-copy-button {
     display: none;

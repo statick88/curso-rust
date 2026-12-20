@@ -1,6 +1,4 @@
----
-title: "Clase 2 · Contar productos y centavos con u32"
----
+# Clase 2 · Contar productos y centavos con u32 {#sec-lecciones-02-tipos}
 
 ## Objetivo
 
@@ -72,5 +70,5 @@ Cambia el valor de `cantidad`, no su tipo ni la unidad del precio.
 el resultado de esta compra. Si muestras solo `250` en un recibo, ¿qué
 información le falta a quien lo lee?
 
-- Practica en el [Laboratorio 2 · Tipos](../laboratorios/02-tipos.qmd).
-- Repasa [Fundamentos](01-fundamentos.qmd) o continúa con [Funciones](03-funciones.qmd).
+- Practica en el [Laboratorio 2 · Tipos](../laboratorios/02-tipos.qmd#sec-laboratorios-02-tipos).
+- Repasa [Fundamentos](01-fundamentos.qmd#sec-lecciones-01-fundamentos) o continúa con [Funciones](03-funciones.qmd#sec-lecciones-03-funciones).

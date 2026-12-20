@@ -1,6 +1,4 @@
----
-title: "Clase 3 · Reutilizar el cálculo de una compra"
----
+# Clase 3 · Reutilizar el cálculo de una compra {#sec-lecciones-03-funciones}
 
 ## Objetivo
 
@@ -74,5 +72,5 @@ Una llamada puede usar otros datos sin cambiar las operaciones de la función.
 Si quisieras cambiar únicamente el texto del recibo, ¿editarías `main`
 o `calcular_total`? Ubica la línea que respalda tu respuesta.
 
-- Tema anterior: [Tipos](02-tipos.qmd).
-- Siguiente paso: [Laboratorio 3 · Funciones](../laboratorios/03-funciones.qmd).
+- Tema anterior: [Tipos](02-tipos.qmd#sec-lecciones-02-tipos).
+- Siguiente paso: [Laboratorio 3 · Funciones](../laboratorios/03-funciones.qmd#sec-laboratorios-03-funciones).

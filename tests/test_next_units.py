@@ -36,10 +36,11 @@ class NextUnits(unittest.TestCase):
                 self.sections(doc, ['Objetivo', 'Conceptos', 'Ejemplo guiado',
                                     'Predice la salida', 'Antes de avanzar'])
                 self.solution(doc.split('## Predice la salida')[1].split('## Antes')[0])
-                self.assertIn(f'(../laboratorios/{name})', doc)
-                self.assertIn(f'({UNITS[1 - UNITS.index(name)]})', doc)
+                self.assertIn(f'(../laboratorios/{name}#sec-laboratorios-{Path(name).stem})', doc)
+                other = UNITS[1 - UNITS.index(name)]
+                self.assertIn(f'({other}#sec-lecciones-{Path(other).stem})', doc)
                 if name == UNITS[0]:
-                    self.assertIn('(01-fundamentos.qmd)', doc)
+                    self.assertIn('(01-fundamentos.qmd#sec-lecciones-01-fundamentos)', doc)
 
     def test_lab_structure_and_points(self):
         for name in UNITS:
@@ -48,7 +49,7 @@ class NextUnits(unittest.TestCase):
                 self.sections(doc, ['Objetivo', 'Requisitos', 'Datos', 'Instrucciones',
                                     'Entregables', 'Rúbrica manual (20 puntos)',
                                     'Solución', 'Reflexión'])
-                self.assertIn(f'(../lecciones/{name})', doc)
+                self.assertIn(f'(../lecciones/{name}#sec-lecciones-{Path(name).stem})', doc)
                 self.assertNotIn('```rust', doc.split('<details>')[0])
                 answer = self.solution(doc)
                 self.assertIn('```rust', answer)

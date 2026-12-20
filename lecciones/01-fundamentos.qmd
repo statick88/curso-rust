@@ -1,6 +1,4 @@
----
-title: "Clase 1 · Pensar un programa antes de escribirlo"
----
+# Clase 1 · Pensar un programa antes de escribirlo {#sec-lecciones-01-fundamentos}
 
 **Objetivo:** leer un programa pequeño en Rust, explicar qué hace y modificarlo con intención.
 
@@ -154,5 +152,5 @@ no reasignamos `total`.
 
 Si todavía no, cambia los números y repite la predicción.
 
-Pon a prueba tu explicación en el [laboratorio de la tienda](../laboratorios/01-tienda.qmd).
-Después, continúa con la [clase sobre tipos de datos](02-tipos.qmd).
+Pon a prueba tu explicación en el [laboratorio de la tienda](../laboratorios/01-tienda.qmd#sec-laboratorios-01-tienda).
+Después, continúa con la [clase sobre tipos de datos](02-tipos.qmd#sec-lecciones-02-tipos).

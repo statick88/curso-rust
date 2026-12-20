@@ -28,7 +28,8 @@ class EstructuraLibro(unittest.TestCase):
                          ['index.qmd', 'about.qmd', 'license.qmd'])
         for ruta in CLASES + LABS + ['about.qmd', 'license.qmd']:
             self.assertTrue((RAIZ / ruta).is_file(), ruta)
-            self.assertIn(f']({ruta})', leer('index.qmd'))
+            label = 'sec-' + ruta.removesuffix('.qmd').replace('/', '-')
+            self.assertIn(f']({ruta}#{label})', leer('index.qmd'))
 
     def test_repositorio_publico(self):
         config = leer('_quarto.yml')

@@ -1,6 +1,4 @@
----
-title: "Laboratorio 3 · Dos compras, una función"
----
+# Laboratorio 3 · Dos compras, una función {#sec-laboratorios-03-funciones}
 
 ## Objetivo
 
@@ -9,8 +7,8 @@ un descuento por compra sin repetir el cálculo en `main`.
 
 ## Requisitos
 
-- [Tipos](../lecciones/02-tipos.qmd): reconocer precios en centavos y cantidades en unidades enteras.
-- [Funciones](../lecciones/03-funciones.qmd): pasar datos en orden y devolver el resultado de una expresión.
+- [Tipos](../lecciones/02-tipos.qmd#sec-lecciones-02-tipos): reconocer precios en centavos y cantidades en unidades enteras.
+- [Funciones](../lecciones/03-funciones.qmd#sec-lecciones-03-funciones): pasar datos en orden y devolver el resultado de una expresión.
 
 ## Datos
 

@@ -1,7 +1,8 @@
 ---
-title: "Sobre el curso y su autor"
 numbered: false
 ---
+
+# Sobre el curso y su autor {#sec-about}
 
 Diego Saavedra es el autor de este curso introductorio de Rust en español de Ecuador.
 
@@ -9,4 +10,4 @@ Las tres unidades parten de una pregunta: ¿cuánto debe pagar una persona por s
 
 En cada laboratorio, anota qué esperas obtener antes de ejecutar el programa. Si el recibo no coincide con tu predicción, revisa los datos, las operaciones y las unidades. La explicación de esa revisión también forma parte del aprendizaje: el número final no cuenta toda la historia.
 
-Consulta el [recorrido del curso](index.qmd#contenido-disponible) o las [condiciones de uso](license.qmd). Para señalar un error, puedes abrir una [incidencia en el repositorio del curso](https://github.com/statick88/curso-rust/issues).
+Consulta el [recorrido del curso](index.qmd#contenido-disponible) o las [condiciones de uso](license.qmd#sec-license). Para señalar un error, puedes abrir una [incidencia en el repositorio del curso](https://github.com/statick88/curso-rust/issues).

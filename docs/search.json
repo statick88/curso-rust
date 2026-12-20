@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Curso Rust",
     "section": "",
-    "text": "Cómo vamos a aprender\nDel problema al código, sin saltarnos el razonamiento. Aprende con ejemplos, practica con intención y comprende los errores.\nComenzar la primera clase\nPrimera clase disponible. Esta página no ejecuta código Rust ni guarda respuestas.",
+    "text": "Aprende Rust: comprende lo que construyes\nSi estás empezando a programar, en este curso escribirás un programa en Rust que calcula el total de una compra. No necesitas conocer otro lenguaje: basta con saber multiplicar cantidades y restar un descuento.\nComenzar la primera clase\nPara ejecutar los ejemplos, puedes usar Rust Playground en el navegador, sin instalar nada, o trabajar con Cargo en tu equipo. La primera clase explica ambas opciones.",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Aprende Rust: comprende lo que construyes</span>"
     ]
@@ -13,8 +13,8 @@
     "objectID": "index.html#metodo",
     "href": "index.html#metodo",
     "title": "Curso Rust",
-    "section": "",
-    "text": "Plantea el problema: identifica datos, proceso y resultado.\nLee un ejemplo: explica qué hace cada instrucción.\nHaz una predicción: razona antes de ejecutar.\nContrasta y mejora: revisa la solución y justifica tus decisiones.",
+    "section": "Cómo vamos a aprender",
+    "text": "Cómo vamos a aprender\n\nPlantea el problema: identifica datos, proceso y resultado.\nLee un ejemplo: explica qué hace cada instrucción.\nHaz una predicción: razona antes de ejecutar.\nContrasta y mejora: revisa la solución y justifica tus decisiones.",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Aprende Rust: comprende lo que construyes</span>"
     ]
@@ -23,8 +23,18 @@
     "objectID": "index.html#contenido-disponible",
     "href": "index.html#contenido-disponible",
     "title": "Curso Rust",
-    "section": "Contenido disponible",
-    "text": "Contenido disponible\nClase 1 · Pensar un programa antes de escribirlo: variables, cálculo, inmutabilidad y tres ejercicios con soluciones desplegables.\nIr a la práctica.\nEl libro incluye navegación lateral, búsqueda y temas claro y oscuro. Los siguientes capítulos se incorporarán cuando su contenido esté preparado.",
+    "section": "Recorrido del curso",
+    "text": "Recorrido del curso\nLee cada clase y resuelve su laboratorio antes de pasar a la siguiente unidad.\n\n\n\nUnidad\nQué aprenderás\nLaboratorio\n\n\n\n\n1. Fundamentos\nDistinguir los datos de la compra de los valores que calcula el programa.\nUn recibo con descuento\n\n\n2. Tipos de datos\nUsar u32 y explicar qué representa cada número.\nEl subtotal en centavos\n\n\n3. Funciones\nEscribir el cálculo una vez y aplicarlo a dos compras.\nDos compras, una función\n\n\n\n¿Ya leíste la primera clase? Ir a la práctica.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Aprende Rust: comprende lo que construyes</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#cómo-revisar-tu-trabajo",
+    "href": "index.html#cómo-revisar-tu-trabajo",
+    "title": "Curso Rust",
+    "section": "Cómo revisar tu trabajo",
+    "text": "Cómo revisar tu trabajo\nCada laboratorio tiene una rúbrica manual de 20 puntos. Conserva tu código, la salida del programa y tu explicación. Compara esos entregables con cada criterio y suma los puntos que correspondan a la evidencia. Luego contrasta tu intento con la solución. Esta página no guarda respuestas ni asigna notas.\nSobre el curso y su autor · Licencia de uso",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Aprende Rust: comprende lo que construyes</span>"
     ]
@@ -36,7 +46,7 @@
     "section": "",
     "text": "1. El problema\nObjetivo: leer un programa pequeño en Rust, explicar qué hace y modificarlo con intención.\nUna tienda necesita calcular el total de una compra. Antes del código, separamos tres elementos:",
     "crumbs": [
-      "Fundamentos",
+      "Unidad 1 · Fundamentos",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Clase 1 · Pensar un programa antes de escribirlo</span>"
     ]
   },
@@ -47,7 +57,7 @@
     "section": "",
     "text": "Elemento\nDescripción\n\n\n\n\nDatos\nPrecio unitario y cantidad.\n\n\nProceso\nMultiplicar precio por cantidad.\n\n\nResultado\nTotal a pagar.",
     "crumbs": [
-      "Fundamentos",
+      "Unidad 1 · Fundamentos",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Clase 1 · Pensar un programa antes de escribirlo</span>"
     ]
   },
@@ -56,9 +66,9 @@
     "href": "lecciones/01-fundamentos.html#la-solución-en-rust",
     "title": "Clase 1 · Pensar un programa antes de escribirlo",
     "section": "2. La solución en Rust",
-    "text": "2. La solución en Rust\nLee el programa de arriba hacia abajo. ¿Dónde aparece cada elemento del problema?\nfn main() {\n    let precio = 1500;\n    let cantidad = 3;\n    let total = precio * cantidad;\n\n    println!(\"Total a pagar: {}\", total);\n}\n\n\n\nCódigo\nSignificado\n\n\n\n\nfn main()\nDefine el punto de entrada del programa.\n\n\nlet precio = 1500;\nVincula el nombre precio con un valor.\n\n\nprecio * cantidad\nCalcula el producto de los dos valores.\n\n\nprintln!\nEs una macro que muestra un mensaje en la terminal.\n\n\n{}\nIndica dónde insertar el valor de total.\n\n\n\nSalida esperada:\nTotal a pagar: 4500\n\n\n\n\n\n\nNotaDecisión de ingeniería\n\n\n\nLos nombres expresan intención. precio * cantidad comunica mejor el cálculo que a * b, aunque ambos puedan producir el mismo resultado.\nEn este ejemplo usamos precios enteros, sin centavos, para concentrarnos en el razonamiento.",
+    "text": "2. La solución en Rust\nLee el programa de arriba hacia abajo. ¿Dónde aparece cada elemento del problema?\nfn main() {\n    let precio = 1500;\n    let cantidad = 3;\n    let total = precio * cantidad;\n\n    println!(\"Total a pagar: {}\", total);\n}\n\n\n\nCódigo\nSignificado\n\n\n\n\nfn main()\nDefine el punto de entrada del programa.\n\n\nlet precio = 1500;\nVincula el nombre precio con un valor.\n\n\nprecio * cantidad\nCalcula el producto de los dos valores.\n\n\nprintln!\nEs una macro que muestra un mensaje en la terminal.\n\n\n{}\nIndica dónde insertar el valor de total.\n\n\n\n\nEjecuta tu primer programa\nAntes de ejecutarlo, anota qué número esperas ver. Elige una de estas rutas:\n\nEn el navegador: abre Rust Playground, reemplaza el ejemplo del editor por el programa completo de la tienda y pulsa Run.\nEn tu equipo, si ya tienes Cargo: abre la terminal en tu carpeta de trabajo, fuera del curso. Crea un proyecto nuevo para no sobrescribir tus ejercicios:\ncargo new mi_primera_tienda\ncd mi_primera_tienda\nSi ese nombre ya existe, elige uno nuevo en ambos comandos. Abre src/main.rs en tu editor, reemplaza su contenido por el programa de la tienda y guárdalo. Desde la terminal del proyecto, ejecuta:\ncargo run\n\nCompara la línea que imprime el programa con tu predicción. Los mensajes de compilación de Cargo no forman parte de la salida de la tienda.\nSalida esperada:\nTotal a pagar: 4500\n\n\n\n\n\n\nNotaDecisión de ingeniería\n\n\n\nLos nombres expresan intención. precio * cantidad comunica mejor el cálculo que a * b, aunque ambos puedan producir el mismo resultado.\nEn este ejemplo usamos precios enteros, sin centavos, para concentrarnos en el razonamiento.",
     "crumbs": [
-      "Fundamentos",
+      "Unidad 1 · Fundamentos",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Clase 1 · Pensar un programa antes de escribirlo</span>"
     ]
   },
@@ -69,7 +79,7 @@
     "section": "3. Qué puede cambiar",
     "text": "3. Qué puede cambiar\nLas variables declaradas con let son inmutables por defecto: no puedes asignarles otro valor después.\nlet cantidad = 3;\ncantidad = 4; // Error: la variable es inmutable.\nSi el problema requiere cambiar el valor, indica esa decisión con mut:\nlet mut cantidad = 3;\ncantidad = 4;\nNo agregues mut por costumbre. Úsalo cuando la variable necesite cambiar.",
     "crumbs": [
-      "Fundamentos",
+      "Unidad 1 · Fundamentos",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Clase 1 · Pensar un programa antes de escribirlo</span>"
     ]
   },
@@ -80,7 +90,7 @@
     "section": "Tu práctica",
     "text": "Tu práctica\nEscribe tus respuestas en un cuaderno o editor antes de abrir cada solución. Primero evaluamos el razonamiento; después lo contrastamos con el resultado.",
     "crumbs": [
-      "Fundamentos",
+      "Unidad 1 · Fundamentos",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Clase 1 · Pensar un programa antes de escribirlo</span>"
     ]
   },
@@ -91,7 +101,7 @@
     "section": "Ejercicio 1 · Predice la salida",
     "text": "Ejercicio 1 · Predice la salida\nSi precio vale 800 y cantidad vale 5, ¿qué mensaje aparece?\n\n\nVer solución del ejercicio 1\n\nTotal a pagar: 4000\nMultiplicamos 800 por 5 y mostramos el resultado.",
     "crumbs": [
-      "Fundamentos",
+      "Unidad 1 · Fundamentos",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Clase 1 · Pensar un programa antes de escribirlo</span>"
     ]
   },
@@ -102,7 +112,7 @@
     "section": "Ejercicio 2 · Aplica un descuento",
     "text": "Ejercicio 2 · Aplica un descuento\nQueremos aplicar un descuento fijo de 500. ¿Qué expresión obtiene el total final?\n\n\nVer solución del ejercicio 2\n\nlet descuento = 500;\nlet total_final = total - descuento;\nCon el total anterior, el resultado es 3500. En este ejercicio el descuento es menor que el total.",
     "crumbs": [
-      "Fundamentos",
+      "Unidad 1 · Fundamentos",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Clase 1 · Pensar un programa antes de escribirlo</span>"
     ]
   },
@@ -113,7 +123,7 @@
     "section": "Ejercicio 3 · Justifica tu decisión",
     "text": "Ejercicio 3 · Justifica tu decisión\nPara calcular ese resultado en una variable nueva, ¿necesitas que total sea mutable? ¿Por qué?\n\n\nVer solución del ejercicio 3\n\nNo. Leemos total y creamos total_final; no reasignamos total.",
     "crumbs": [
-      "Fundamentos",
+      "Unidad 1 · Fundamentos",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Clase 1 · Pensar un programa antes de escribirlo</span>"
     ]
   },
@@ -122,10 +132,393 @@
     "href": "lecciones/01-fundamentos.html#antes-de-avanzar",
     "title": "Clase 1 · Pensar un programa antes de escribirlo",
     "section": "Antes de avanzar",
-    "text": "Antes de avanzar\n¿Puedes explicar el programa sin leer la solución? ¿Puedes justificar cuándo usarías mut?\nSi todavía no, cambia los números y repite la predicción.\nPróximo tema propuesto: tipos de datos y funciones. Todavía no publicado.",
+    "text": "Antes de avanzar\n¿Puedes explicar el programa sin leer la solución? ¿Puedes justificar cuándo usarías mut?\nSi todavía no, cambia los números y repite la predicción.\nPon a prueba tu explicación en el laboratorio de la tienda. Después, continúa con la clase sobre tipos de datos.",
     "crumbs": [
-      "Fundamentos",
+      "Unidad 1 · Fundamentos",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Clase 1 · Pensar un programa antes de escribirlo</span>"
+    ]
+  },
+  {
+    "objectID": "lecciones/02-tipos.html",
+    "href": "lecciones/02-tipos.html",
+    "title": "Clase 2 · Contar productos y centavos con u32",
+    "section": "",
+    "text": "Objetivo\nCalcula el subtotal de una compra y explica dos decisiones distintas: qué tipo de número usa el programa y qué cuenta cada número.",
+    "crumbs": [
+      "Unidad 2 · Tipos de datos",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Clase 2 · Contar productos y centavos con u32</span>"
+    ]
+  },
+  {
+    "objectID": "lecciones/02-tipos.html#conceptos",
+    "href": "lecciones/02-tipos.html#conceptos",
+    "title": "Clase 2 · Contar productos y centavos con u32",
+    "section": "Conceptos",
+    "text": "Conceptos\nUna tienda vende cuadernos a 125 centavos cada uno. Para registrar ese precio no necesitamos escribir una fracción: contamos centavos, no dólares. Para registrar la cantidad también contamos unidades enteras, pero esta vez las unidades son cuadernos.\nEn Rust, u32 es un tipo de entero sin signo de 32 bits: admite cero y enteros positivos hasta un límite. Los datos fijos de esta compra y su producto son pequeños y caben en ese tipo. Escribimos : u32 después del nombre para dejar explícita esa elección, sin depender de que Rust la deduzca.\n\n\n\nNombre\nTipo\n¿Qué cuenta aquí?\n\n\n\n\nprecio\nu32\nCentavos por cuaderno.\n\n\ncantidad\nu32\nCuadernos.\n\n\nsubtotal\nu32\nCentavos por la compra completa.\n\n\n\nEl tipo no distingue dinero de productos. Somos nosotros quienes le damos sentido al 125 al decir «centavos por cuaderno».",
+    "crumbs": [
+      "Unidad 2 · Tipos de datos",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Clase 2 · Contar productos y centavos con u32</span>"
+    ]
+  },
+  {
+    "objectID": "lecciones/02-tipos.html#ejemplo-guiado",
+    "href": "lecciones/02-tipos.html#ejemplo-guiado",
+    "title": "Clase 2 · Contar productos y centavos con u32",
+    "section": "Ejemplo guiado",
+    "text": "Ejemplo guiado\nSigue una compra de dos cuadernos. Lee cada declaración como «nombre, tipo, valor». En la tercera, el valor proviene de las dos anteriores.\nfn main() {\n    let precio: u32 = 125;\n    let cantidad: u32 = 2;\n    let subtotal: u32 = precio * cantidad;\n\n    println!(\"Subtotal: {} centavos\", subtotal);\n}\nSalida esperada:\nSubtotal: 250 centavos\nCada cuaderno aporta 125 centavos. Al sumar ese precio dos veces obtenemos 250 centavos. La multiplicación expresa esa misma cuenta en un solo paso.",
+    "crumbs": [
+      "Unidad 2 · Tipos de datos",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Clase 2 · Contar productos y centavos con u32</span>"
+    ]
+  },
+  {
+    "objectID": "lecciones/02-tipos.html#predice-la-salida",
+    "href": "lecciones/02-tipos.html#predice-la-salida",
+    "title": "Clase 2 · Contar productos y centavos con u32",
+    "section": "Predice la salida",
+    "text": "Predice la salida\nSi la compra fuera de cuatro cuadernos al mismo precio, ¿qué línea verías? Escríbela con su unidad antes de abrir la respuesta.\n\n\nComparar mi predicción\n\nVerías Subtotal: 500 centavos: cuatro veces 125 son 500. Cambia el valor de cantidad, no su tipo ni la unidad del precio.",
+    "crumbs": [
+      "Unidad 2 · Tipos de datos",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Clase 2 · Contar productos y centavos con u32</span>"
+    ]
+  },
+  {
+    "objectID": "lecciones/02-tipos.html#antes-de-avanzar",
+    "href": "lecciones/02-tipos.html#antes-de-avanzar",
+    "title": "Clase 2 · Contar productos y centavos con u32",
+    "section": "Antes de avanzar",
+    "text": "Antes de avanzar\nu32 indica cuáles son los números posibles; «centavos» indica cómo leer el resultado de esta compra. Si muestras solo 250 en un recibo, ¿qué información le falta a quien lo lee?\n\nPractica en el Laboratorio 2 · Tipos.\nRepasa Fundamentos o continúa con Funciones.",
+    "crumbs": [
+      "Unidad 2 · Tipos de datos",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Clase 2 · Contar productos y centavos con u32</span>"
+    ]
+  },
+  {
+    "objectID": "lecciones/03-funciones.html",
+    "href": "lecciones/03-funciones.html",
+    "title": "Clase 3 · Reutilizar el cálculo de una compra",
+    "section": "",
+    "text": "Objetivo\nSepara el cálculo del total del mensaje del recibo: una función devuelve los centavos que se deben pagar y main muestra el resultado.",
+    "crumbs": [
+      "Unidad 3 · Funciones",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Clase 3 · Reutilizar el cálculo de una compra</span>"
+    ]
+  },
+  {
+    "objectID": "lecciones/03-funciones.html#conceptos",
+    "href": "lecciones/03-funciones.html#conceptos",
+    "title": "Clase 3 · Reutilizar el cálculo de una compra",
+    "section": "Conceptos",
+    "text": "Conceptos\nLa tienda calcula primero el subtotal y luego resta un descuento fijo una sola vez por compra. Para no copiar las operaciones en cada recibo, les damos un nombre: calcular_total.\nLee fn calcular_total(precio: u32, cantidad: u32, descuento: u32) -&gt; u32 como una promesa: «Con estos tres datos, te devuelvo un entero».\n\n\n\n\n\n\n\nParte\nCómo leerla\n\n\n\n\nfn calcular_total\nDefine la función y le da un nombre para llamarla.\n\n\nprecio, cantidad, descuento\nSon parámetros: nombres que reciben los valores de cada llamada, en ese orden.\n\n\n-&gt; u32\nIndica el tipo del valor que devuelve la función. Aquí representa centavos.\n\n\n\nTrabajaremos solo con valores fijos no negativos cuyo producto cabe en u32. El descuento en centavos no puede superar el subtotal: así el resultado de la resta también es un entero no negativo.",
+    "crumbs": [
+      "Unidad 3 · Funciones",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Clase 3 · Reutilizar el cálculo de una compra</span>"
+    ]
+  },
+  {
+    "objectID": "lecciones/03-funciones.html#ejemplo-guiado",
+    "href": "lecciones/03-funciones.html#ejemplo-guiado",
+    "title": "Clase 3 · Reutilizar el cálculo de una compra",
+    "section": "Ejemplo guiado",
+    "text": "Ejemplo guiado\nRetomemos los dos cuadernos de 125 centavos. Esta vez la tienda descuenta 30 centavos del subtotal. Empieza a leer por main: localiza los tres valores de la llamada y busca el parámetro que recibe cada uno.\nfn calcular_total(precio: u32, cantidad: u32, descuento: u32) -&gt; u32 {\n    let subtotal = precio * cantidad;\n    subtotal - descuento\n}\n\nfn main() {\n    let total = calcular_total(125, 2, 30);\n    println!(\"Total: {} centavos\", total);\n}\nSalida esperada:\nTotal: 220 centavos\nLa línea que define subtotal termina con ;. En cambio, la expresión final subtotal - descuento va sin punto y coma: su valor es el que devuelve la función. En main, total recibe 220; recién entonces println! escribe el mensaje.",
+    "crumbs": [
+      "Unidad 3 · Funciones",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Clase 3 · Reutilizar el cálculo de una compra</span>"
+    ]
+  },
+  {
+    "objectID": "lecciones/03-funciones.html#predice-la-salida",
+    "href": "lecciones/03-funciones.html#predice-la-salida",
+    "title": "Clase 3 · Reutilizar el cálculo de una compra",
+    "section": "Predice la salida",
+    "text": "Predice la salida\nSin cambiar la función, imagina la llamada calcular_total(125, 2, 250). Anota la línea que mostraría main. ¿Se cumple la condición del descuento?\n\n\nComparar mi predicción\n\nLa línea sería Total: 0 centavos. El subtotal es 250 y el descuento es igual al subtotal, no mayor. La función devuelve la diferencia: cero.",
+    "crumbs": [
+      "Unidad 3 · Funciones",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Clase 3 · Reutilizar el cálculo de una compra</span>"
+    ]
+  },
+  {
+    "objectID": "lecciones/03-funciones.html#antes-de-avanzar",
+    "href": "lecciones/03-funciones.html#antes-de-avanzar",
+    "title": "Clase 3 · Reutilizar el cálculo de una compra",
+    "section": "Antes de avanzar",
+    "text": "Antes de avanzar\nUna llamada puede usar otros datos sin cambiar las operaciones de la función. Si quisieras cambiar únicamente el texto del recibo, ¿editarías main o calcular_total? Ubica la línea que respalda tu respuesta.\n\nTema anterior: Tipos.\nSiguiente paso: Laboratorio 3 · Funciones.",
+    "crumbs": [
+      "Unidad 3 · Funciones",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Clase 3 · Reutilizar el cálculo de una compra</span>"
+    ]
+  },
+  {
+    "objectID": "laboratorios/01-tienda.html",
+    "href": "laboratorios/01-tienda.html",
+    "title": "Laboratorio 1 · Un recibo con descuento",
+    "section": "",
+    "text": "Objetivos\nUna clienta compra cuatro artículos del mismo precio y recibe un descuento por toda la compra. Tu tarea es imprimir un recibo de dos líneas: cuánto costaba la compra antes del descuento y cuánto debe pagar la clienta.\nAl terminar, podrás:",
+    "crumbs": [
+      "Laboratorios",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Laboratorio 1 · Un recibo con descuento</span>"
+    ]
+  },
+  {
+    "objectID": "laboratorios/01-tienda.html#objetivos",
+    "href": "laboratorios/01-tienda.html#objetivos",
+    "title": "Laboratorio 1 · Un recibo con descuento",
+    "section": "",
+    "text": "Distinguir los datos que conoces al inicio de los valores que debes calcular.\nEscribir y ejecutar un programa que muestre ambos importes en centavos.\nExplicar por qué obtener un total distinto del subtotal no requiere cambiar el subtotal.",
+    "crumbs": [
+      "Laboratorios",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Laboratorio 1 · Un recibo con descuento</span>"
+    ]
+  },
+  {
+    "objectID": "laboratorios/01-tienda.html#datos-de-la-compra",
+    "href": "laboratorios/01-tienda.html#datos-de-la-compra",
+    "title": "Laboratorio 1 · Un recibo con descuento",
+    "section": "Datos de la compra",
+    "text": "Datos de la compra\n\n\n\n\n\n\n\n\nNombre\nValor\nQué representa\n\n\n\n\nprecio\n1200\nCentavos por un artículo.\n\n\ncantidad\n4\nNúmero de artículos.\n\n\ndescuento\n800\nCentavos que se restan una sola vez por la compra.\n\n\n\nUsa enteros: un dólar equivale a 100 centavos, así que 1200 representa 12 dólares, no 1200 dólares. Conserva los centavos hasta imprimir el recibo.\nCondiciones del caso: ningún dato es negativo y el descuento es menor o igual que el subtotal. Los datos de la tabla ya cumplen estas condiciones. Escríbelos directamente en el programa; no necesitas pedir datos por teclado ni comprobar condiciones en el código.",
+    "crumbs": [
+      "Laboratorios",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Laboratorio 1 · Un recibo con descuento</span>"
+    ]
+  },
+  {
+    "objectID": "laboratorios/01-tienda.html#instrucciones",
+    "href": "laboratorios/01-tienda.html#instrucciones",
+    "title": "Laboratorio 1 · Un recibo con descuento",
+    "section": "Instrucciones",
+    "text": "Instrucciones\n\nPredice. En papel, calcula el costo de los cuatro artículos. A ese importe réstale el descuento. Anota ambos números antes de ejecutar nada.\nPrepara el programa. Abre Rust Playground o crea otro proyecto con Cargo siguiendo la clase de fundamentos. Empieza con este programa y escribe tus instrucciones entre las llaves:\nfn main() {\n}\nRepresenta la compra. Usa let para darle un nombre a cada dato. Calcula subtotal a partir del precio y la cantidad. Después calcula total a partir del subtotal y el descuento, sin reasignar ningún valor.\nImprime el recibo. Usa dos veces println!. Pon la etiqueta Subtotal: en la primera línea y Total a pagar: en la segunda. Después de cada etiqueta muestra un espacio, el valor calculado y la palabra centavos separada por otro espacio.\nContrasta. Pulsa Run en el navegador o guarda src/main.rs y usa cargo run en la carpeta del proyecto. Si el subtotal coincide con tu predicción pero el total no, revisa cuántas veces aplicaste el descuento.",
+    "crumbs": [
+      "Laboratorios",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Laboratorio 1 · Un recibo con descuento</span>"
+    ]
+  },
+  {
+    "objectID": "laboratorios/01-tienda.html#entregables",
+    "href": "laboratorios/01-tienda.html#entregables",
+    "title": "Laboratorio 1 · Un recibo con descuento",
+    "section": "Entregables",
+    "text": "Entregables\n\nCódigo: entrega el contenido completo de main.rs, incluido fn main().\nSalida observada: copia las dos líneas que imprimió tu programa, no tu predicción ni los mensajes de compilación.\nExplicación breve: en tres o cuatro oraciones, identifica los datos, describe el proceso y explica qué resultado debe leer la clienta para pagar. Usa una línea de tu código para justificar por qué no necesitas mut.",
+    "crumbs": [
+      "Laboratorios",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Laboratorio 1 · Un recibo con descuento</span>"
+    ]
+  },
+  {
+    "objectID": "laboratorios/01-tienda.html#rúbrica-de-revisión-manual-20-puntos",
+    "href": "laboratorios/01-tienda.html#rúbrica-de-revisión-manual-20-puntos",
+    "title": "Laboratorio 1 · Un recibo con descuento",
+    "section": "Rúbrica de revisión manual · 20 puntos",
+    "text": "Rúbrica de revisión manual · 20 puntos\nRevisa tu entrega antes de abrir la solución. Suma solo los puntos de las evidencias presentes; cada fila indica cómo asignar crédito parcial.\n\n\n\n\n\n\n\n\nCriterio\nMáximo\nEvidencia y crédito parcial\n\n\n\n\nDatos del caso\n3\n1 por cada dato declarado con el valor y el significado de la tabla.\n\n\nCálculos\n6\n3 por obtener el subtotal multiplicando precio y cantidad; 3 por obtener el total restando el descuento una sola vez al subtotal.\n\n\nPrograma y recibo\n5\n1 por entregar un main que compila; 2 por cada línea observada: 1 por el importe correcto y 1 por su etiqueta y unidad en la posición indicada.\n\n\nRazonamiento\n6\n1 por identificar los datos, 1 por explicar la multiplicación, 1 por explicar la resta y 1 por identificar el importe a pagar. Suma 1 por señalar dónde se lee el subtotal y 1 por explicar por qué crear el total no lo reasigna.\n\n\n\n\n\nComparar con una solución explicada\n\nfn main() {\n    let precio = 1200;\n    let cantidad = 4;\n    let descuento = 800;\n\n    let subtotal = precio * cantidad;\n    let total = subtotal - descuento;\n\n    println!(\"Subtotal: {} centavos\", subtotal);\n    println!(\"Total a pagar: {} centavos\", total);\n}\nSalida del programa:\nSubtotal: 4800 centavos\nTotal a pagar: 4000 centavos\nLos tres datos describen la compra antes de calcular el recibo. Cuatro artículos de 1200 centavos cuestan 4800 centavos; al descontar 800 quedan 4000 por pagar. En let total = subtotal - descuento; se lee subtotal, pero el resultado recibe un nombre nuevo. Por eso subtotal conserva 4800 y todavía lo puedes imprimir sin volver a calcularlo.",
+    "crumbs": [
+      "Laboratorios",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Laboratorio 1 · Un recibo con descuento</span>"
+    ]
+  },
+  {
+    "objectID": "laboratorios/01-tienda.html#reflexión",
+    "href": "laboratorios/01-tienda.html#reflexión",
+    "title": "Laboratorio 1 · Un recibo con descuento",
+    "section": "Reflexión",
+    "text": "Reflexión\nImagina que la clienta te pregunta por qué aparecen dos importes distintos. ¿Qué línea de tu programa usarías para explicarle la diferencia? Si se elimina el descuento, ¿qué dato cambiarías y qué línea del recibo conservaría su valor?",
+    "crumbs": [
+      "Laboratorios",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Laboratorio 1 · Un recibo con descuento</span>"
+    ]
+  },
+  {
+    "objectID": "laboratorios/02-tipos.html",
+    "href": "laboratorios/02-tipos.html",
+    "title": "Laboratorio 2 · El subtotal en centavos",
+    "section": "",
+    "text": "Objetivo\nPrepara una línea de recibo para la venta de tres carpetas. El número del recibo debe salir de un cálculo, no de escribir el resultado a mano.",
+    "crumbs": [
+      "Laboratorios",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Laboratorio 2 · El subtotal en centavos</span>"
+    ]
+  },
+  {
+    "objectID": "laboratorios/02-tipos.html#requisitos",
+    "href": "laboratorios/02-tipos.html#requisitos",
+    "title": "Laboratorio 2 · El subtotal en centavos",
+    "section": "Requisitos",
+    "text": "Requisitos\n\nFundamentos: declarar valores con let y mostrar un resultado.\nTipos: anotar un entero con : u32 y distinguir el tipo de la unidad.",
+    "crumbs": [
+      "Laboratorios",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Laboratorio 2 · El subtotal en centavos</span>"
+    ]
+  },
+  {
+    "objectID": "laboratorios/02-tipos.html#datos",
+    "href": "laboratorios/02-tipos.html#datos",
+    "title": "Laboratorio 2 · El subtotal en centavos",
+    "section": "Datos",
+    "text": "Datos\n\n\n\nDato fijo\nValor\nUnidad\n\n\n\n\nPrecio de una carpeta\n250\nCentavos por carpeta\n\n\nCantidad vendida\n3\nCarpetas\n\n\n\nUsa solo estos datos. Son enteros no negativos y el subtotal cabe en u32. El cliente necesita el subtotal en centavos, sin descuentos.",
+    "crumbs": [
+      "Laboratorios",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Laboratorio 2 · El subtotal en centavos</span>"
+    ]
+  },
+  {
+    "objectID": "laboratorios/02-tipos.html#instrucciones",
+    "href": "laboratorios/02-tipos.html#instrucciones",
+    "title": "Laboratorio 2 · El subtotal en centavos",
+    "section": "Instrucciones",
+    "text": "Instrucciones\n\nAntes de programar, calcula cuánto aporta cada carpeta al subtotal y anota tu predicción.\nEn main.rs, crea main y declara el precio y la cantidad con su tipo explícito.\nCalcula el subtotal a partir de esas dos variables. Guárdalo en una tercera variable de tipo u32.\nMuestra una sola línea con la etiqueta Subtotal:, seguida de un espacio, el valor y la palabra centavos separada por otro espacio.\nCompila con rustc main.rs y ejecuta ./main. Compara la línea obtenida con tu predicción.",
+    "crumbs": [
+      "Laboratorios",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Laboratorio 2 · El subtotal en centavos</span>"
+    ]
+  },
+  {
+    "objectID": "laboratorios/02-tipos.html#entregables",
+    "href": "laboratorios/02-tipos.html#entregables",
+    "title": "Laboratorio 2 · El subtotal en centavos",
+    "section": "Entregables",
+    "text": "Entregables\n\nFuente: el archivo main.rs con las tres declaraciones y el mensaje.\nSalida: la línea copiada de la ejecución, incluida la unidad.\nRazonamiento: explica por qué u32 sirve para estos datos y cómo se pasa de centavos por carpeta a centavos por compra.",
+    "crumbs": [
+      "Laboratorios",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Laboratorio 2 · El subtotal en centavos</span>"
+    ]
+  },
+  {
+    "objectID": "laboratorios/02-tipos.html#rúbrica-manual-20-puntos",
+    "href": "laboratorios/02-tipos.html#rúbrica-manual-20-puntos",
+    "title": "Laboratorio 2 · El subtotal en centavos",
+    "section": "Rúbrica manual (20 puntos)",
+    "text": "Rúbrica manual (20 puntos)\nSuma los puntos de los logros que se observan en cada fila. Un logro ausente vale cero.\n\n\n\n\n\n\n\n\nCriterio\nMáximo\nAsignación de puntos\n\n\n\n\nDatos y tipos\n6\nPor cada dato fijo: 1 por el valor correcto y 2 por la anotación u32.\n\n\nSubtotal\n5\n3 por multiplicar las dos variables; 2 por guardar el producto con tipo explícito.\n\n\nRecibo\n5\n3 por presentar la salida ejecutada con el valor correcto; 2 por la etiqueta y la unidad solicitadas.\n\n\nExplicación\n4\n2 por justificar el tipo para estos números; 2 por explicar las unidades del producto.",
+    "crumbs": [
+      "Laboratorios",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Laboratorio 2 · El subtotal en centavos</span>"
+    ]
+  },
+  {
+    "objectID": "laboratorios/02-tipos.html#solución",
+    "href": "laboratorios/02-tipos.html#solución",
+    "title": "Laboratorio 2 · El subtotal en centavos",
+    "section": "Solución",
+    "text": "Solución\n\n\nComparar el programa, la salida y el razonamiento\n\nfn main() {\n    let precio: u32 = 250;\n    let cantidad: u32 = 3;\n    let subtotal: u32 = precio * cantidad;\n\n    println!(\"Subtotal: {} centavos\", subtotal);\n}\nSalida esperada:\nSubtotal: 750 centavos\nCada una de las tres carpetas aporta 250 centavos. Los tres aportes suman 750 centavos, no 750 carpetas. Tanto los datos como el producto son enteros pequeños no negativos; por eso caben en u32.",
+    "crumbs": [
+      "Laboratorios",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Laboratorio 2 · El subtotal en centavos</span>"
+    ]
+  },
+  {
+    "objectID": "laboratorios/02-tipos.html#reflexión",
+    "href": "laboratorios/02-tipos.html#reflexión",
+    "title": "Laboratorio 2 · El subtotal en centavos",
+    "section": "Reflexión",
+    "text": "Reflexión\nSi alguien leyera el precio como 250 dólares por carpeta, ¿qué cambiaría en su interpretación del recibo aunque el programa usara el mismo tipo?",
+    "crumbs": [
+      "Laboratorios",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Laboratorio 2 · El subtotal en centavos</span>"
+    ]
+  },
+  {
+    "objectID": "laboratorios/03-funciones.html",
+    "href": "laboratorios/03-funciones.html",
+    "title": "Laboratorio 3 · Dos compras, una función",
+    "section": "",
+    "text": "Objetivo\nEmite dos totales en una sola ejecución. Usa la misma función para aplicar un descuento por compra sin repetir el cálculo en main.",
+    "crumbs": [
+      "Laboratorios",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Laboratorio 3 · Dos compras, una función</span>"
+    ]
+  },
+  {
+    "objectID": "laboratorios/03-funciones.html#requisitos",
+    "href": "laboratorios/03-funciones.html#requisitos",
+    "title": "Laboratorio 3 · Dos compras, una función",
+    "section": "Requisitos",
+    "text": "Requisitos\n\nTipos: reconocer precios en centavos y cantidades en unidades enteras.\nFunciones: pasar datos en orden y devolver el resultado de una expresión.",
+    "crumbs": [
+      "Laboratorios",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Laboratorio 3 · Dos compras, una función</span>"
+    ]
+  },
+  {
+    "objectID": "laboratorios/03-funciones.html#datos",
+    "href": "laboratorios/03-funciones.html#datos",
+    "title": "Laboratorio 3 · Dos compras, una función",
+    "section": "Datos",
+    "text": "Datos\n\n\n\n\n\n\n\n\n\nCompra\nPrecio (centavos por unidad)\nCantidad (unidades)\nDescuento por compra (centavos)\n\n\n\n\n1\n1200\n4\n800\n\n\n2\n250\n3\n50\n\n\n\nUsa estos valores fijos: son pequeños, no negativos y cada subtotal cabe en u32. En ambas compras, el descuento es menor o igual que el subtotal.",
+    "crumbs": [
+      "Laboratorios",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Laboratorio 3 · Dos compras, una función</span>"
+    ]
+  },
+  {
+    "objectID": "laboratorios/03-funciones.html#instrucciones",
+    "href": "laboratorios/03-funciones.html#instrucciones",
+    "title": "Laboratorio 3 · Dos compras, una función",
+    "section": "Instrucciones",
+    "text": "Instrucciones\n\nAnota el subtotal y el total que esperas en cada compra, antes de escribir código.\nEn main.rs, define calcular_total con los parámetros precio, cantidad y descuento, en ese orden. Los tres parámetros y el retorno son de tipo u32.\nDentro de la función, calcula el subtotal y aplica el descuento una sola vez. Devuelve el total con una expresión final sin punto y coma.\nDesde main, llama a la función una vez por cada fila. Muestra los resultados en dos líneas, en orden, con las etiquetas Compra 1: y Compra 2:. Después de cada etiqueta, escribe un espacio, el total, otro espacio y centavos.\nCompila con rustc main.rs y ejecuta ./main. Contrasta las dos líneas con tus cuentas iniciales.",
+    "crumbs": [
+      "Laboratorios",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Laboratorio 3 · Dos compras, una función</span>"
+    ]
+  },
+  {
+    "objectID": "laboratorios/03-funciones.html#entregables",
+    "href": "laboratorios/03-funciones.html#entregables",
+    "title": "Laboratorio 3 · Dos compras, una función",
+    "section": "Entregables",
+    "text": "Entregables\n\nFuente: main.rs con una sola definición de calcular_total y dos llamadas.\nSalida: las dos líneas copiadas de la misma ejecución.\nRazonamiento: para cada fila, muestra el subtotal y explica cómo sabes que el descuento no lo supera.",
+    "crumbs": [
+      "Laboratorios",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Laboratorio 3 · Dos compras, una función</span>"
+    ]
+  },
+  {
+    "objectID": "laboratorios/03-funciones.html#rúbrica-manual-20-puntos",
+    "href": "laboratorios/03-funciones.html#rúbrica-manual-20-puntos",
+    "title": "Laboratorio 3 · Dos compras, una función",
+    "section": "Rúbrica manual (20 puntos)",
+    "text": "Rúbrica manual (20 puntos)\nSuma los logros demostrados, incluso si la solución está incompleta. Asigna cero por cada logro ausente.\n\n\n\n\n\n\n\n\nCriterio\nMáximo\nAsignación de puntos\n\n\n\n\nDefinición\n4\n1 por el nombre; 2 por los tres parámetros u32 en orden; 1 por el tipo de retorno.\n\n\nCálculo\n4\n2 por calcular el subtotal en la función; 2 por devolver la resta del descuento como expresión final.\n\n\nLlamadas\n4\n2 por cada compra que llama a la misma función con los datos correspondientes.\n\n\nRecibos\n4\nPor cada línea: 1 por el valor correcto y 1 por su etiqueta y unidad.\n\n\nJustificación\n4\nPor cada fila: 1 por el subtotal correcto y 1 por compararlo con el descuento.",
+    "crumbs": [
+      "Laboratorios",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Laboratorio 3 · Dos compras, una función</span>"
+    ]
+  },
+  {
+    "objectID": "laboratorios/03-funciones.html#solución",
+    "href": "laboratorios/03-funciones.html#solución",
+    "title": "Laboratorio 3 · Dos compras, una función",
+    "section": "Solución",
+    "text": "Solución\n\n\nComparar las llamadas, la salida y las cuentas\n\nfn calcular_total(precio: u32, cantidad: u32, descuento: u32) -&gt; u32 {\n    let subtotal = precio * cantidad;\n    subtotal - descuento\n}\n\nfn main() {\n    let primera = calcular_total(1200, 4, 800);\n    let segunda = calcular_total(250, 3, 50);\n\n    println!(\"Compra 1: {} centavos\", primera);\n    println!(\"Compra 2: {} centavos\", segunda);\n}\nSalida esperada:\nCompra 1: 4000 centavos\nCompra 2: 700 centavos\nEn la primera compra, cuatro unidades a 1200 centavos dan 4800 centavos; 800 no supera 4800 y quedan 4000. En la segunda, tres unidades a 250 dan 750 centavos; 50 no supera 750 y quedan 700. En ambos casos se resta el descuento del subtotal, no del precio de cada unidad.",
+    "crumbs": [
+      "Laboratorios",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Laboratorio 3 · Dos compras, una función</span>"
+    ]
+  },
+  {
+    "objectID": "laboratorios/03-funciones.html#reflexión",
+    "href": "laboratorios/03-funciones.html#reflexión",
+    "title": "Laboratorio 3 · Dos compras, una función",
+    "section": "Reflexión",
+    "text": "Reflexión\nSeñala qué líneas cambian los datos de una compra a otra. ¿Por qué esas líneas pueden ser distintas sin que cambie la definición de la función?",
+    "crumbs": [
+      "Laboratorios",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Laboratorio 3 · Dos compras, una función</span>"
+    ]
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Sobre el curso y su autor",
+    "section": "",
+    "text": "Diego Saavedra es el autor de este curso introductorio de Rust en español de Ecuador.\nLas tres unidades parten de una pregunta: ¿cuánto debe pagar una persona por su compra? Primero separas los datos del cálculo; después eliges cómo representar las cantidades y, por último, reúnes el cálculo en una función que puedes usar con otras compras.\nEn cada laboratorio, anota qué esperas obtener antes de ejecutar el programa. Si el recibo no coincide con tu predicción, revisa los datos, las operaciones y las unidades. La explicación de esa revisión también forma parte del aprendizaje: el número final no cuenta toda la historia.\nConsulta el recorrido del curso o las condiciones de uso. Para señalar un error, puedes abrir una incidencia en el repositorio del curso.\n\n\n\n Volver arriba",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Sobre el curso y su autor</span>"
+    ]
+  },
+  {
+    "objectID": "license.html",
+    "href": "license.html",
+    "title": "Licencia de uso del curso",
+    "section": "",
+    "text": "Este curso es propiedad de Diego Saavedra. Puedes utilizar el material con fines educativos o personales y modificar los ejemplos para aprender.\nNecesitas el permiso explícito del autor para redistribuir el material, venderlo, usarlo con fines comerciales o compartirlo fuera del hogar o del aula. No puedes presentar el material como propio.\nPara solicitar permiso, escribe a Diego Saavedra.\n\n\n\n Volver arriba",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Licencia de uso del curso</span>"
     ]
   }
 ]

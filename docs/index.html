@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="author" content="Diego Saavedra">
 <meta name="description" content="Curso introductorio en español de Ecuador, con ejemplos guiados y práctica.">
 
 <title>Curso Rust</title>
@@ -37,6 +38,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
 <link href="./lecciones/01-fundamentos.html" rel="next">
+<link href="./images/course-mark.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -286,10 +288,32 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
 <!-- sidebar -->
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Sitio web">
-    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./images/course-mark.svg" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./images/course-mark.svg" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
     <div class="sidebar-title mb-0 py-0">
       <a href="./">Curso Rust</a> 
-        <div class="sidebar-tools-main">
+        <div class="sidebar-tools-main tools-wide">
+    <a href="https://github.com/statick88/curso-rust" title="Ejecutar el código" class="quarto-navigation-tool px-1" aria-label="Ejecutar el código"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Descargar" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Descargar"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="./curso-rust.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Descargar PDF
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="./curso-rust.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Descargar ePub
+            </a>
+          </li>
+      </ul>
+    </div>
   <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Alternar modo oscuro" aria-label="Alternar modo oscuro"><i class="bi"></i></button>
   <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Alternar modo lector">
   <div class="quarto-reader-toggle-btn">
@@ -314,7 +338,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="false">
- <span class="menu-text" id="quarto-sidebar-section-1-label">Fundamentos</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Unidad 1 · Fundamentos</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
       <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
@@ -324,6 +348,65 @@ ul.task-list li input[type="checkbox"] {
 </li>
       </ul>
   </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Unidad 2 · Tipos de datos</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./lecciones/02-tipos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Clase 2 · Contar productos y centavos con u32</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Unidad 3 · Funciones</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./lecciones/03-funciones.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Clase 3 · Reutilizar el cálculo de una compra</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Laboratorios</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./laboratorios/01-tienda.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Laboratorio 1 · Un recibo con descuento</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./laboratorios/02-tipos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Laboratorio 2 · El subtotal en centavos</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./laboratorios/03-funciones.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Laboratorio 3 · Dos compras, una función</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./about.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Sobre el curso y su autor</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./license.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Licencia de uso del curso</span></a>
+  </div>
+</li>
     </ul>
     </div>
 </nav>
@@ -334,8 +417,12 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">En esta página</h2>
    
   <ul>
-  <li><a href="#metodo" id="toc-metodo" class="nav-link active" data-scroll-target="#metodo">Cómo vamos a aprender</a></li>
-  <li><a href="#contenido-disponible" id="toc-contenido-disponible" class="nav-link" data-scroll-target="#contenido-disponible">Contenido disponible</a></li>
+  <li><a href="#sec-index" id="toc-sec-index" class="nav-link active" data-scroll-target="#sec-index">Aprende Rust: comprende lo que construyes</a>
+  <ul class="collapse">
+  <li><a href="#metodo" id="toc-metodo" class="nav-link" data-scroll-target="#metodo">Cómo vamos a aprender</a></li>
+  <li><a href="#contenido-disponible" id="toc-contenido-disponible" class="nav-link" data-scroll-target="#contenido-disponible">Recorrido del curso</a></li>
+  <li><a href="#cómo-revisar-tu-trabajo" id="toc-cómo-revisar-tu-trabajo" class="nav-link" data-scroll-target="#cómo-revisar-tu-trabajo">Cómo revisar tu trabajo</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -358,6 +445,12 @@ ul.task-list li input[type="checkbox"] {
 
 <div class="quarto-title-meta">
 
+    <div>
+    <div class="quarto-title-meta-heading">Autor/a</div>
+    <div class="quarto-title-meta-contents">
+             <p>Diego Saavedra </p>
+          </div>
+  </div>
     
   
     
@@ -368,9 +461,11 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Del problema al código, sin saltarnos el razonamiento. Aprende con ejemplos, practica con intención y comprende los errores.</p>
-<p><a href="./lecciones/01-fundamentos.html" class="btn btn-primary">Comenzar la primera clase</a></p>
-<p>Primera clase disponible. Esta página no ejecuta código Rust ni guarda respuestas.</p>
+<section id="sec-index" class="level1">
+<h1>Aprende Rust: comprende lo que construyes</h1>
+<p>Si estás empezando a programar, en este curso escribirás un programa en Rust que calcula el total de una compra. No necesitas conocer otro lenguaje: basta con saber multiplicar cantidades y restar un descuento.</p>
+<p><a href="./lecciones/01-fundamentos.html#sec-lecciones-01-fundamentos" class="btn btn-primary">Comenzar la primera clase</a></p>
+<p>Para ejecutar los ejemplos, puedes usar Rust Playground en el navegador, sin instalar nada, o trabajar con Cargo en tu equipo. La primera clase explica ambas opciones.</p>
 <section id="metodo" class="level2">
 <h2 class="anchored" data-anchor-id="metodo">Cómo vamos a aprender</h2>
 <ol type="1">
@@ -381,12 +476,43 @@ ul.task-list li input[type="checkbox"] {
 </ol>
 </section>
 <section id="contenido-disponible" class="level2">
-<h2 class="anchored" data-anchor-id="contenido-disponible">Contenido disponible</h2>
-<p><a href="./lecciones/01-fundamentos.html">Clase 1 · Pensar un programa antes de escribirlo</a>: variables, cálculo, inmutabilidad y tres ejercicios con soluciones desplegables.</p>
-<p><a href="./lecciones/01-fundamentos.html#practica">Ir a la práctica</a>.</p>
-<p>El libro incluye navegación lateral, búsqueda y temas claro y oscuro. Los siguientes capítulos se incorporarán cuando su contenido esté preparado.</p>
+<h2 class="anchored" data-anchor-id="contenido-disponible">Recorrido del curso</h2>
+<p>Lee cada clase y resuelve su laboratorio antes de pasar a la siguiente unidad.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Unidad</th>
+<th>Qué aprenderás</th>
+<th>Laboratorio</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. <a href="./lecciones/01-fundamentos.html#sec-lecciones-01-fundamentos">Fundamentos</a></td>
+<td>Distinguir los datos de la compra de los valores que calcula el programa.</td>
+<td><a href="./laboratorios/01-tienda.html#sec-laboratorios-01-tienda">Un recibo con descuento</a></td>
+</tr>
+<tr class="even">
+<td>2. <a href="./lecciones/02-tipos.html#sec-lecciones-02-tipos">Tipos de datos</a></td>
+<td>Usar <code>u32</code> y explicar qué representa cada número.</td>
+<td><a href="./laboratorios/02-tipos.html#sec-laboratorios-02-tipos">El subtotal en centavos</a></td>
+</tr>
+<tr class="odd">
+<td>3. <a href="./lecciones/03-funciones.html#sec-lecciones-03-funciones">Funciones</a></td>
+<td>Escribir el cálculo una vez y aplicarlo a dos compras.</td>
+<td><a href="./laboratorios/03-funciones.html#sec-laboratorios-03-funciones">Dos compras, una función</a></td>
+</tr>
+</tbody>
+</table>
+<p>¿Ya leíste la primera clase? <a href="./lecciones/01-fundamentos.html#practica">Ir a la práctica</a>.</p>
+</section>
+<section id="cómo-revisar-tu-trabajo" class="level2">
+<h2 class="anchored" data-anchor-id="cómo-revisar-tu-trabajo">Cómo revisar tu trabajo</h2>
+<p>Cada laboratorio tiene una rúbrica manual de <strong>20 puntos</strong>. Conserva tu código, la salida del programa y tu explicación. Compara esos entregables con cada criterio y suma los puntos que correspondan a la evidencia. Luego contrasta tu intento con la solución. Esta página no guarda respuestas ni asigna notas.</p>
+<p><a href="./about.html#sec-about">Sobre el curso y su autor</a> · <a href="./license.html#sec-license">Licencia de uso</a></p>
 
 
+</section>
 </section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Volver arriba</a></main> <!-- /main -->

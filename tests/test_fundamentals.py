@@ -19,7 +19,8 @@ class Fundamentos(unittest.TestCase):
 
     def test_recorrido_desde_la_clase(self):
         clase = CLASE.read_text(encoding='utf-8')
-        for destino in ('../laboratorios/01-tienda.qmd', '02-tipos.qmd'):
+        for destino in ('../laboratorios/01-tienda.qmd#sec-laboratorios-01-tienda',
+                        '02-tipos.qmd#sec-lecciones-02-tipos'):
             self.assertIn(f']({destino})', clase)
         for paso in ('cargo new', 'src/main.rs', 'cargo run', 'https://play.rust-lang.org/'):
             self.assertIn(paso, clase)

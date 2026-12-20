@@ -24,7 +24,7 @@ class Fuentes(unittest.TestCase):
 
     def test_enlaces_de_portada(self):
         portada = leer('index.qmd')
-        for destino in (CLASE, CLASE + '#practica'):
+        for destino in (CLASE + '#sec-lecciones-01-fundamentos', CLASE + '#practica'):
             self.assertIn(f']({destino})', portada)
         self.assertRegex(leer(CLASE), r'(?m)^#+ .+\{#practica\}$')
 
